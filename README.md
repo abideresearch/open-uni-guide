@@ -1,48 +1,44 @@
-# StudyBench · 名校公开课目录
+# 开放课典 · OpenCanon
 
-**[浏览目录](https://open-uni-guide.pages.dev/) · [English](https://open-uni-guide.pages.dev/#lang=en) · [备用入口](https://studybench.ai.studio/) · [反馈失效链接](https://github.com/abideresearch/open-uni-guide/issues/new)**
+**[正式学习网站](https://opencanon.pages.dev/) · [备用直连入口](https://open-uni-guide.pages.dev/) · [English](https://opencanon.pages.dev/#lang=en) · [反馈访问状态](https://github.com/abideresearch/open-uni-guide/issues/new)**
 
-A bilingual index of open courses, lectures, books and academic collections. Search in English or Chinese, use a course number, or start with a guided reading list. The directory runs from a single HTML file without dependencies.
+> 那些曾经只有少数人能够走进的课堂，今天，你也可以坐下来听一听。  
+> Fifty world-class university courses, verified for independent self-learners.
 
-从一门课开始，按学习顺序找到配套教材和进一步阅读。目录提供中英双语检索，课程以英文授课为主。无需本站账号。
+OpenCanon v2.0.0 将原目录收窄提纯为 **50 门核验的世界名校免费公开课与开源教材**（涵盖计算机科学、人工智能与数据、数学、自然科学、经济心理社会、人文哲学艺术、逻辑与学术写作 7 大赛道），零付费墙、零登录、零外部静态资源依赖，内置双轨学法、15 分钟最小启动任务、防幻觉 AI 伴学包与前端 Canvas 竖版分享卡。
 
-| 学习路线 | Suggested starting point |
-| --- | --- |
-| [编程入门](https://open-uni-guide.pages.dev/#path=code) | Scratch → Python → CS50 → algorithms |
-| [数学基础](https://open-uni-guide.pages.dev/#path=math) | University mathematics → calculus → linear algebra → statistics |
-| [人工智能](https://open-uni-guide.pages.dev/#path=ai) | Elements of AI → mathematical foundations → language models |
-| [文学经典](https://open-uni-guide.pages.dev/#path=books) | Literary theory → Dante → Cervantes → Shakespeare |
-| [圣经研究](https://open-uni-guide.pages.dev/#path=bible) | Yale historical surveys → DTS courses → textual tools → church history |
-| [论文写作](https://open-uni-guide.pages.dev/#path=research) | Argument → revision → citation → research collections |
+## 目录结构
 
-## Coverage
+```text
+├── index.html               # 根目录发布入口（与 dist/index.html 同步）
+├── config/site.json         # 品牌名与双域名唯一配置源
+├── data/
+│   ├── canon.json           # 50 门核心课典（双轨学法、诚实劝退、AI 伴学包、术语词包）
+│   ├── tracks.json          # 7 大学科赛道 + 4 套 30 天微冲刺课单
+│   ├── toolkit.json         # 现代名校自学工具箱（国内/海外分流指引）
+│   └── archive_pool.json    # V1 归档备查条目（不发布至首页）
+├── src/
+│   ├── template.html        # 页面模板（纸感视觉与内联 SVG）
+│   ├── styles.css
+│   └── app.js               # 独立课程抽屉、状态持久化、Markdown 导出、Canvas 分享卡
+├── scripts/
+│   ├── build.mjs            # 一键编译 index.html / dist/index.html / dist/global.html
+│   └── check.mjs            # 零依赖数据、语法、外链与品牌隔离校验器
+└── dist/
+    ├── index.html           # 国内主力站单文件（默认中文）
+    └── global.html          # 海外 / Google AI Studio 品牌版单文件（默认英文）
+```
 
-| Courses | Lecture series | Books & notes | Collections | Total |
-| ---: | ---: | ---: | ---: | ---: |
-| 144 | 122 | 23 | 38 | **327** |
+## 构建与校验
 
-- 26 institutions and projects across 12 categories. The provider field identifies an academic connection or project. It does not imply endorsement or hosting.
-- 171 entries lead to a non-YouTube site, including 25 with optional YouTube recordings. 156 have only a YouTube destination. [Hide YouTube](https://open-uni-guide.pages.dev/#direct=1) suppresses both primary and secondary video links.
-- Availability, enrollment, access to full texts and embedded media vary by institution and network. Materials and videos can be from different terms. Student year labels have been removed because they were not official prerequisites.
-- 书签只保存在当前浏览器与域名中。分享列表会携带检索词、筛选条件和学习路线，不会上传收藏。主站和备用站各自保存偏好。
+需 Node.js 20+，无需安装任何 npm 依赖：
 
-## Maintenance
+```bash
+node scripts/build.mjs
+node scripts/check.mjs
+```
 
-Open [index.html](index.html) directly. No build, API key, account or package manager is required. Only this file is needed at runtime.
+## 双轨域名部署
 
-1. Confirm the destination on the provider’s site. Check the actual subject, edition, available material and enrollment terms. Keep titles factual and write a short original summary in both languages.
-2. Edit the JSON block with ID `catalog` inside `index.html`. Each item occupies one line for review. Use a new permanent numeric ID. Keep existing IDs stable for bookmarks and paths. Dictionaries and ordered path IDs live in `meta`.
-3. Use `url` for the preferred HTTPS destination and optional `video` for a related YouTube recording. Set `signup` when registration is required. Do not count mirrors as additional entries.
-4. Run `node check.mjs` with Node.js 20 or later. Update the table above from its output. The check validates data, link structure, duplicate URLs, bilingual fields, path references and script syntax. It does not verify live responses.
-5. Test narrow and wide screens, both languages, a shared filter, empty results, bookmarks and pagination. Check that hiding YouTube leaves no YouTube anchors.
-6. Keep the root entry point for Cloudflare Pages. For a direct upload, publish only `index.html`. Sync the same HTML into the StudyBench app, then check both public URLs after release. A Git commit alone does not verify either deployment.
-
-## Curation notes
-
-The December 2026 revision adds 52 entries and prioritizes 25 course pages over video-only links. Examples include [CS50P](https://cs50.harvard.edu/python/), [CS336](https://cs336.stanford.edu/), [Open Yale Courses](https://oyc.yale.edu/), [DTS Global Institute](https://courses.dts.edu/), [Harvard College Writing Center](https://writingcenter.fas.harvard.edu/pages/strategies-essay-writing) and [OpenIntro](https://www.openintro.org/book/ims/).
-
-Earlier replacements are retained where appropriate. Berkeley’s SticiGui is a text, MIT 6.5840 is a changing course schedule, and Harvard Library provides a collections guide. When reporting a problem, include the title, link and observed behavior. Omit private account details.
-
-## Attribution
-
-An independent project by [Abide Research](https://github.com/abideresearch), inspired by the public course list at [free.uni](https://www.freeuni.tech/). No affiliation with the institutions listed. Linked materials remain subject to their providers’ terms. This repository contains a directory and does not redistribute the courses.
+- **正式学习网站**：通过 Cloudflare Pages 发布 `dist/index.html` 至 `opencanon.pages.dev`（并同步兼容 `open-uni-guide.pages.dev`；后续绑定独立自定义域名只需修改 `config/site.json` 重编）。
+- **Google 品牌首页 / 海外入口**：可将 `dist/global.html` 直接发布至 Google AI Studio（`opencanon.ai.studio`）。

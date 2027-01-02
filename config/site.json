@@ -1,0 +1,35 @@
+{
+  "brand": {
+    "en": "OpenCanon",
+    "zh": "开放课典",
+    "eyebrow_zh": "世界名校开放课典 · 50 门精选核验",
+    "eyebrow_en": "CURATED OPEN UNIVERSITY CANON · 50 VERIFIED COURSES",
+    "tagline_zh": "那些曾经只有少数人能够走进的课堂，今天，你也可以坐下来听一听。",
+    "tagline_en": "Fifty world-class university courses, verified for independent self-learners.",
+    "subline_zh": "少而精的中文开放大学课单 · 逐项标注真实访问条件、双轨修读法与 AI 伴学包 · 永久免费、零付费墙",
+    "subline_en": "Opinionated, zero-paywall canon · Honest access labels, dual-track study guides & AI companion kits"
+  },
+  "domains": {
+    "cn_primary": "https://opencanon.pages.dev/",
+    "cn_mirror": "https://open-uni-guide.pages.dev/",
+    "global_ai_studio": "https://opencanon.ai.studio/",
+    "tuci_url": "https://tucicards.pages.dev/",
+    "feedback_url": "https://github.com/abideresearch/open-uni-guide/issues/new"
+  },
+  "targets": {
+    "cn": {
+      "default_lang": "zh",
+      "canonical": "https://opencanon.pages.dev/",
+      "alt_entry_url": "https://open-uni-guide.pages.dev/",
+      "alt_entry_label_zh": "备用直连入口",
+      "alt_entry_label_en": "Backup Mirror"
+    },
+    "global": {
+      "default_lang": "en",
+      "canonical": "https://opencanon.ai.studio/",
+      "alt_entry_url": "https://opencanon.pages.dev/",
+      "alt_entry_label_zh": "正式学习网站",
+      "alt_entry_label_en": "Primary Site"
+    }
+  }
+}

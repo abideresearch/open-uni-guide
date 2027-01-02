@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="__DEFAULT_LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8f7f2">
+<title>__PAGE_TITLE__</title>
+<meta name="description" content="__META_DESC__">
+<link rel="canonical" href="__CANONICAL_URL__">
+<meta property="og:title" content="__PAGE_TITLE__">
+<meta property="og:description" content="__META_DESC__">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316383e'/%3E%3Cpath d='M4 7L15 10V26L4 23ZM28 7L17 10V26L28 23Z' fill='%23faf7ed'/%3E%3C/svg%3E">
+<style>
+__INLINE_CSS__
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a href="./" class="logo" id="logoLink">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#16383e"/><path fill="#fffaf0" d="M6 12Q12 11 19 15V31Q13 27 6 28ZM34 12Q28 11 21 15V31Q27 27 34 28Z"/><path fill="#e6a564" d="M20 4L21.6 8 26 9 21.6 10 20 14 18.4 10 14 9 18.4 8Z"/></svg>
+    <span id="brandMain">开放课典</span>
+    <span class="logo-sub" id="brandSub">OpenCanon</span>
+  </a>
+  <div class="bar">
+    <button class="pill-btn" id="toolkitBtn"></button>
+    <button class="pill-btn" id="savedBtn"></button>
+    <button class="pill-btn" id="langBtn"></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="heroTitle"></h1>
+    <p class="tagline" id="heroTagline"></p>
+    <p id="stats"></p>
+    <form class="field" role="search" id="searchForm">
+      <span id="lensIcon"></span>
+      <input type="search" id="q" maxlength="100" autocomplete="off">
+      <button class="solid" type="submit" id="searchBtn"></button>
+    </form>
+    <svg class="art" viewBox="0 0 540 253" fill="#f8f7f2" stroke="#294e51" stroke-width="1.15" stroke-linejoin="round" aria-hidden="true">
+      <defs>
+        <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4L4 0" stroke-width=".7"/></pattern>
+        <pattern id="shade" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M1 0V3" stroke-width="1.4"/></pattern>
+        <g id="column"><path d="M0 0H14L12 4H2ZM3 5H11L12 57H2ZM1 58H13V61H1Z"/><path d="M5 6L4 56M7 6V56M9 6L10 56M2 4H12"/></g>
+        <g id="wing"><path d="M0 0H133V53H0Z"/><path d="M0 3H133M0 9H133M0 12H133M0 44H133M0 48H133"/><g fill="url(#shade)"><path d="M8 40V23a5 5 0 0 1 10 0V40Z"/><path d="M26 40V23a5 5 0 0 1 10 0V40Z"/><path d="M44 40V23a5 5 0 0 1 10 0V40Z"/><path d="M62 40V23a5 5 0 0 1 10 0V40Z"/><path d="M80 40V23a5 5 0 0 1 10 0V40Z"/><path d="M98 40V23a5 5 0 0 1 10 0V40Z"/><path d="M116 40V23a5 5 0 0 1 10 0V40Z"/></g><path d="M-4 0L12 -13H132V0Z" fill="url(#hatch)"/></g>
+        <g id="poplar"><path d="M0 0Q-22 -14 -13 -45Q-11 -76 0 -91Q10 -73 14 -44Q23 -19 0 0Z" fill="#f8f7f2"/><path d="M0 0Q-22 -14 -13 -45Q-11 -76 0 -91Q-3 -50 5 -36Z" fill="url(#shade)"/><path d="M0 12V-65M0 -10L12 -29M0 -29L9 -43M0 -38L-8 -54M0 -48L7 -62M0 -16L-9 -27"/></g>
+      </defs>
+      <circle cx="369" cy="115" r="85" stroke="none" fill="#f0cc97"/>
+      <g fill="none" stroke-width=".85"><path d="M42 121H178M74 113H151M98 108H167M378 98H503M404 91H475M422 86H464M371 151H529M31 169H174M116 85H202M137 80H193"/><path d="M116 58q9 0 13 7q4 -8 15 -10M153 42q7 0 10 6q3 -7 10 -7M429 54q8 0 13 7q5 -8 14 -9" stroke-width="1.55"/></g>
+      <use href="#wing" x="73" y="180"/><use href="#wing" x="345" y="180"/>
+      <path d="M270 8V28M270 10l20 5 -20 4" fill="#b05638"/>
+      <path d="M260 54V38H257L270 24L283 38H280V54Z"/><path d="M258 38H282M263 39V52M267 39V52M273 39V52M277 39V52"/>
+      <path d="M210 113Q216 65 257 53H283Q324 65 330 113Z" fill="url(#hatch)"/>
+      <path d="M218 113Q225 65 260 53H273Q303 68 308 113Z"/>
+      <path d="M228 113Q234 66 261 53M242 113Q244 67 264 53M254 113Q256 64 267 53M270 113V53M286 113Q284 64 273 53M299 113Q296 66 277 53M318 113Q312 65 281 53" fill="none"/>
+      <path d="M252 54H288L283 50H257ZM204 112H336L330 120H210ZM211 120H329V153H211Z"/>
+      <path d="M207 115H333M211 124H329M211 146H329"/>
+      <g fill="url(#shade)"><path d="M215 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M228 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M241 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M254 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M267 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M280 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M293 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M306 145v-13a3 3 0 0 1 6 0v13Z"/><path d="M319 145v-13a3 3 0 0 1 6 0v13Z"/></g>
+      <path d="M185 162H355V230H185Z" fill="url(#hatch)"/><path d="M175 163L270 128L365 163Z"/><path d="M190 159L270 132L350 159Z" fill="url(#hatch)"/><circle cx="270" cy="149" r="8"/><path d="M266 149H274M270 145V153"/>
+      <path d="M178 163H362L357 171H183ZM181 167H359"/>
+      <path d="M257 230V200a13 13 0 0 1 26 0V230Z" fill="#294e51"/>
+      <use href="#column" x="185" y="171"/><use href="#column" x="207" y="171"/><use href="#column" x="229" y="171"/><use href="#column" x="251" y="171"/><use href="#column" x="275" y="171"/><use href="#column" x="297" y="171"/><use href="#column" x="319" y="171"/><use href="#column" x="341" y="171"/>
+      <path d="M179 232H361V236H179ZM173 236H367V240H173ZM167 240H373V244H167Z"/>
+      <use href="#poplar" transform="translate(69 231) scale(.88)"/><use href="#poplar" transform="translate(99 230) scale(1.2)"/><use href="#poplar" transform="translate(129 232) scale(.7)"/><use href="#poplar" transform="translate(437 232) scale(.92)"/><use href="#poplar" transform="translate(470 230) scale(1.32)"/><use href="#poplar" transform="translate(500 232) scale(.72)"/>
+      <path d="M9 245H529M29 239H160M390 240H537M44 234H177M370 234H519M122 249H390M66 249H106M418 249H483"/>
+    </svg>
+  </section>
+
+  <section class="sprints-wrap" aria-label="Micro-Sprints">
+    <div class="strip-head">
+      <span class="strip-title" id="sprintStripTitle"></span>
+    </div>
+    <div class="sprint-row" id="sprintRow"></div>
+    <div class="sprint-panel" id="sprintPanel" hidden></div>
+  </section>
+
+  <section class="tracks-wrap" aria-label="Discipline Tracks">
+    <div class="track-pills" id="trackPills"></div>
+    <p class="track-desc" id="trackDesc" hidden></p>
+    <div class="branches" id="branchGrid" hidden></div>
+  </section>
+
+  <div id="filters">
+    <select id="accessFilter"></select>
+    <select id="uniFilter"></select>
+    <select id="sectionFilter"></select>
+    <button class="ghost" id="resetBtn"></button>
+  </div>
+
+  <div class="heading">
+    <h2 tabindex="-1" id="resultsHeading"><span id="listLabel"></span><span id="count" aria-live="polite"></span></h2>
+    <button class="ghost" id="shareListBtn"></button>
+  </div>
+
+  <div id="grid"></div>
+  <div id="empty" hidden>
+    <p id="emptyText"></p>
+    <button class="solid" id="clearEmptyBtn" style="margin-top:14px"></button>
+  </div>
+
+  <noscript>请启用 JavaScript 浏览开放课典，或直接访问 <a href="https://cs50.harvard.edu/">Harvard CS50</a> · <a href="https://ocw.mit.edu/">MIT OCW</a> · <a href="https://oyc.yale.edu/">Open Yale Courses</a> · <a href="https://openstax.org/">OpenStax</a>。</noscript>
+</main>
+
+<p class="note" id="footNote"></p>
+<footer class="foot">
+  <span id="footBrand"></span>
+  <div class="links">
+    <a id="altEntryLink" href="__ALT_ENTRY_URL__" target="_blank" rel="noopener noreferrer"></a>
+    <a id="tuciFootLink" href="__TUCI_URL__" target="_blank" rel="noopener noreferrer"></a>
+    <a id="feedbackLink" href="__FEEDBACK_URL__" target="_blank" rel="noopener noreferrer"></a>
+    <a href="#heroTitle" id="topLink"></a>
+  </div>
+</footer>
+</div>
+
+<!-- Course Detail Drawer -->
+<div class="backdrop" id="drawerBackdrop" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" id="drawerSheet"></div>
+</div>
+
+<!-- Toolkit Modal -->
+<div class="backdrop modal-center" id="toolkitBackdrop" hidden>
+  <div class="sheet modal-card" role="dialog" aria-modal="true" aria-labelledby="toolkitTitle" id="toolkitSheet"></div>
+</div>
+
+<!-- Share Card Preview Modal -->
+<div class="backdrop modal-center" id="cardBackdrop" hidden>
+  <div class="sheet modal-card" role="dialog" aria-modal="true" aria-labelledby="cardModalTitle" id="cardSheet"></div>
+</div>
+
+<div role="status" id="toast" hidden></div>
+
+<script type="application/json" id="bundle">
+__INLINE_JSON__
+</script>
+<script>
+__INLINE_JS__
+</script>
+</body>
+</html>

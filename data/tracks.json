@@ -1,0 +1,121 @@
+{
+  "tracks": [
+    {
+      "id": "cs",
+      "zh": "计算机科学底座",
+      "en": "Computer Science Core",
+      "desc_zh": "按目标分叉选课：从零基础体验、Python 实用脚本，到 CS61A/B、系统、数据库与现代全栈。",
+      "desc_en": "Branch by goal: from zero-code scratchpads and Python to systems, databases, and full-stack projects.",
+      "branches": [
+        { "goal_zh": "零基础先体验", "goal_en": "Absolute beginner", "slugs": ["harvard-cs50-scratch", "harvard-cs50p"] },
+        { "goal_zh": "用 Python 自动化", "goal_en": "Practical Python", "slugs": ["harvard-cs50p", "mit-missing-semester"] },
+        { "goal_zh": "系统打牢 CS 底座", "goal_en": "Systematic CS core", "slugs": ["harvard-cs50x", "berkeley-cs61a", "berkeley-cs61b", "cmu-15213", "berkeley-cs186"] },
+        { "goal_zh": "做出线上真实项目", "goal_en": "Ship web projects", "slugs": ["harvard-cs50p", "mit-missing-semester", "helsinki-fullstackopen"] }
+      ]
+    },
+    {
+      "id": "ai",
+      "zh": "人工智能与数据",
+      "en": "AI & Data Science",
+      "desc_zh": "从非技术通识入门，经过数据思维、数学底座、统计学习，一直走到从零构建大语言模型。",
+      "desc_en": "From non-technical intuition through data science, math, and deep learning to building LLMs from scratch."
+    },
+    {
+      "id": "math",
+      "zh": "数学与定量思维",
+      "en": "Math & Quantitative Thinking",
+      "desc_zh": "微积分、线性代数、离散数学与现代统计，为工程、经济与 AI 打下不虚的底层直觉。",
+      "desc_en": "Calculus, linear algebra, discrete math, and modern statistics for durable analytical intuition."
+    },
+    {
+      "id": "sci",
+      "zh": "自然科学与物理",
+      "en": "Natural Sciences",
+      "desc_zh": "费曼讲义领衔，覆盖力学、天体、化学、生命与地球气候，重塑看懂物质世界的科学框架。",
+      "desc_en": "Led by Feynman's Lectures across physics, astrophysics, chemistry, biology, and Earth climate."
+    },
+    {
+      "id": "econ_soc",
+      "zh": "经济、心理与社会",
+      "en": "Economics, Mind & Society",
+      "desc_zh": "用微观、宏观、博弈论、金融市场与心理学，看清人性决策、激励机制与现代社会运转。",
+      "desc_en": "Understand incentives, markets, strategy, human psychology, and modern social institutions."
+    },
+    {
+      "id": "hum",
+      "zh": "人文、哲学与艺术",
+      "en": "Humanities, Philosophy & Arts",
+      "desc_zh": "伦理思辨、西方文明主线、文学细读与艺术史年表，培养独立判断与长期人文底色。",
+      "desc_en": "Ethical reasoning, Western history, close reading, and art history for independent judgment."
+    },
+    {
+      "id": "method",
+      "zh": "逻辑、写作与研究",
+      "en": "Logic, Writing & Research",
+      "desc_zh": "清晰论证、学术写作、规范引文与同行评审哲学辞书，把“看过课”变成“能独立思考与写作”。",
+      "desc_en": "Clear reasoning, essay writing, citation craft, and peer-reviewed reference tools."
+    }
+  ],
+  "sprints": [
+    {
+      "id": "sprint-thinking",
+      "badge_zh": "30 天微冲刺",
+      "badge_en": "30-Day Sprint",
+      "title_zh": "30 天重建理性与思辨",
+      "title_en": "30 Days of Clear Thinking",
+      "subtitle_zh": "每周 4 小时 · 零基础友好 · 告别情绪化站队，建立论证、伦理与博弈直觉",
+      "subtitle_en": "4 hrs/week · Beginner-friendly · Build habits of argument, ethics, and strategic reasoning",
+      "steps": [
+        { "week": "W1", "slug": "openstax-intro-philosophy", "focus_zh": "精读第 1–2 章：什么是有效论证与常见逻辑谬误", "focus_en": "Read Ch. 1–2: valid arguments and common logical fallacies" },
+        { "week": "W2", "slug": "harvard-justice", "focus_zh": "看前 4 讲（电车难题、功利主义、自由主义）并写 300 字立场反驳", "focus_en": "Watch Lectures 1–4 and write a 300-word counterargument" },
+        { "week": "W3", "slug": "yale-game-theory", "focus_zh": "看前 5 讲（占优策略、纳什均衡），用日常案例复盘一次博弈", "focus_en": "Watch Lectures 1–5 (dominance, Nash equilibrium) with a real-life case" },
+        { "week": "W4", "slug": "harvard-essay-writing", "focus_zh": "按哈佛论证模板，写一篇 800 字有正反交锋的短评", "focus_en": "Draft an 800-word argument essay with explicit counterarguments" }
+      ]
+    },
+    {
+      "id": "sprint-ai",
+      "badge_zh": "30 天微冲刺",
+      "badge_en": "30-Day Sprint",
+      "title_zh": "零基础 4 周听懂 AI 底层",
+      "title_en": "4 Weeks to Demystify Modern AI",
+      "subtitle_zh": "每周 5 小时 · 不被营销话术唬住，从概念、Python 到大模型原理走通闭环",
+      "subtitle_en": "5 hrs/week · Move past hype from core concepts and Python to LLM fundamentals",
+      "steps": [
+        { "week": "W1", "slug": "helsinki-elements-of-ai", "focus_zh": "完成前 3 章互动练习，厘清搜索、概率与机器学习边界", "focus_en": "Complete Ch. 1–3 on search, probability, and ML limits" },
+        { "week": "W2", "slug": "harvard-cs50p", "focus_zh": "学完 Week 0–2（函数、条件、循环），写出第一个能跑的数据小脚本", "focus_en": "Finish Week 0–2 and run your first working Python script" },
+        { "week": "W3", "slug": "d2l-book", "focus_zh": "通读第 1–3 章（线性神经网络与梯度下降），跑通一个在线 Notebook", "focus_en": "Read Ch. 1–3 and run a live gradient descent notebook" },
+        { "week": "W4", "slug": "stanford-cs336", "focus_zh": "精读第 1 讲课程概述与分词/算力账本，搞懂大模型训练究竟贵在哪里", "focus_en": "Study Lecture 1 overview, tokenization, and compute budgeting" }
+      ]
+    },
+    {
+      "id": "sprint-econ",
+      "badge_zh": "30 天微冲刺",
+      "badge_en": "30-Day Sprint",
+      "title_zh": "上班族的 4 周现代经济学直觉",
+      "title_en": "4-Week Modern Economics Intuition",
+      "subtitle_zh": "每周 4 小时 · 无需高数 · 看懂利率、通胀、市场激励与金融风险",
+      "subtitle_en": "4 hrs/week · No heavy calculus · Understand incentives, inflation, and markets",
+      "steps": [
+        { "week": "W1", "slug": "core-econ-2", "focus_zh": "读完 Unit 1–2（技术进步、机会成本与生产率曲线）", "focus_en": "Read Units 1–2 on technology, opportunity cost, and growth" },
+        { "week": "W2", "slug": "openstax-macro-3e", "focus_zh": "挑读 GDP、通胀与货币政策 3 章，对照当年真实宏观数据", "focus_en": "Read GDP, inflation, and monetary policy chapters against live data" },
+        { "week": "W3", "slug": "yale-financial-markets", "focus_zh": "选看风险分散、行为金融与保险机制 4 讲（配英文逐字稿精读）", "focus_en": "Study 4 lectures on diversification, behavioral finance, and risk" },
+        { "week": "W4", "slug": "yale-game-theory", "focus_zh": "精看逆向归纳与承诺可信度 3 讲，复盘一次职场或商业谈判", "focus_en": "Study backward induction and credible commitments in negotiation" }
+      ]
+    },
+    {
+      "id": "sprint-cs-upgrade",
+      "badge_zh": "6 周硬核补课",
+      "badge_en": "6-Week CS Core",
+      "title_zh": "非科班程序员的 6 周底层补课",
+      "title_en": "6-Week Systems Upgrade for Self-Taught Devs",
+      "subtitle_zh": "每周 6–8 小时 · 跳出“只会调框架”，把工程工具、抽象与数据库打通",
+      "subtitle_en": "6–8 hrs/week · Go beyond frameworks into tooling, abstraction, and databases",
+      "steps": [
+        { "week": "W1", "slug": "mit-missing-semester", "focus_zh": "吃透 Shell、Git 内部原理、Vim/调试器（官方中文版直读）", "focus_en": "Master shell, Git internals, and debugging workflows" },
+        { "week": "W2–3", "slug": "berkeley-cs61a", "focus_zh": "精读 Composing Programs 第 1–2 章：高阶函数、递归与数据抽象", "focus_en": "Read Composing Programs Ch. 1–2 on higher-order functions and abstraction" },
+        { "week": "W4–5", "slug": "cmu-15213", "focus_zh": "攻克数据表示、缓存局部性与虚拟内存核心讲义", "focus_en": "Master data representation, cache locality, and virtual memory" },
+        { "week": "W6", "slug": "berkeley-cs186", "focus_zh": "看懂 B+ 树索引、查询优化器与事务隔离级别", "focus_en": "Understand B+ tree indexes, query planning, and transaction isolation" }
+      ]
+    }
+  ]
+}

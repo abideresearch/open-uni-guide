@@ -1,0 +1,4683 @@
+{
+  "note": "Archived non-theology entries from v1 (327 -> 50 canon + 11 theology handoff + archive pool). Kept for reference only; not published to the public homepage.",
+  "count": 268,
+  "items": [
+    {
+      "id": 0,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "计算机科学与 Python 编程导论",
+        "en": "Introduction to Computer Science and Programming in Python"
+      },
+      "desc": {
+        "zh": "从循环、函数到调试，用小程序练习计算思维。",
+        "en": "Build small programs with loops and functions, then learn to test and debug them."
+      },
+      "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+      "topics": [
+        {
+          "en": "Variables and loops",
+          "zh": "变量与循环"
+        },
+        {
+          "en": "Functions",
+          "zh": "函数"
+        },
+        {
+          "en": "Lists and dictionaries",
+          "zh": "列表与字典"
+        },
+        {
+          "en": "Testing your code",
+          "zh": "测试代码"
+        }
+      ],
+      "code": "6.0001"
+    },
+    {
+      "id": 8,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "ma",
+        "ph"
+      ],
+      "title": {
+        "en": "Differential equations",
+        "zh": "微分方程"
+      },
+      "desc": {
+        "en": "Equations that describe the real world.",
+        "zh": "描述现实世界的方程。"
+      },
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+      "code": "18.03SC"
+    },
+    {
+      "id": 11,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "li"
+      ],
+      "title": {
+        "en": "Introduction to psychology",
+        "zh": "心理学导论"
+      },
+      "desc": {
+        "en": "How the mind works.",
+        "zh": "心智如何运作。"
+      },
+      "url": "https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/",
+      "code": "9.00SC"
+    },
+    {
+      "id": 12,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computation structures",
+        "zh": "计算结构"
+      },
+      "desc": {
+        "en": "From a transistor to a computer.",
+        "zh": "从晶体管到一台计算机。"
+      },
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+      "code": "6.004"
+    },
+    {
+      "id": 14,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Quantum physics",
+        "zh": "量子物理"
+      },
+      "desc": {
+        "en": "The strange rules of small things.",
+        "zh": "微观世界的奇特规则。"
+      },
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+      "topics": [
+        {
+          "en": "Waves and particles",
+          "zh": "波与粒子"
+        },
+        {
+          "en": "The Schrödinger equation",
+          "zh": "薛定谔方程"
+        },
+        {
+          "en": "Tunnelling",
+          "zh": "隧穿"
+        },
+        {
+          "en": "The hydrogen atom",
+          "zh": "氢原子"
+        }
+      ],
+      "code": "8.04"
+    },
+    {
+      "id": 15,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "bu"
+      ],
+      "title": {
+        "en": "Finance theory",
+        "zh": "金融理论"
+      },
+      "desc": {
+        "en": "Stocks, bonds, risk and value.",
+        "zh": "股票、债券、风险与价值。"
+      },
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+      "topics": [
+        {
+          "en": "Present value",
+          "zh": "现值"
+        },
+        {
+          "en": "Bonds",
+          "zh": "债券"
+        },
+        {
+          "en": "Stocks",
+          "zh": "股票"
+        },
+        {
+          "en": "Risk and return",
+          "zh": "风险与回报"
+        }
+      ],
+      "code": "15.401"
+    },
+    {
+      "id": 16,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "机器学习导论",
+        "en": "Introduction to Machine Learning"
+      },
+      "desc": {
+        "zh": "从分类、回归到神经网络，配有课程练习。",
+        "en": "Study classification, regression and neural networks with exercises."
+      },
+      "url": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/",
+      "video": "https://www.youtube.com/playlist?list=PLxC_ffO4q_rW0bqQB80_vcQB09HOA3ClV",
+      "code": "6.036"
+    },
+    {
+      "id": 17,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Distributed systems",
+        "zh": "分布式系统"
+      },
+      "desc": {
+        "en": "How big services stay online.",
+        "zh": "大型服务如何保持在线。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB",
+      "topics": [
+        {
+          "en": "Replication",
+          "zh": "复制"
+        },
+        {
+          "en": "Consensus with Raft",
+          "zh": "用 Raft 达成共识"
+        },
+        {
+          "en": "Consistency",
+          "zh": "一致性"
+        },
+        {
+          "en": "Fault tolerance",
+          "zh": "容错"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Design of algorithms",
+        "zh": "算法设计"
+      },
+      "desc": {
+        "en": "The harder second course.",
+        "zh": "难度更高的第二门算法课。"
+      },
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+      "code": "6.046J"
+    },
+    {
+      "id": 19,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "bu",
+        "ma"
+      ],
+      "title": {
+        "en": "Maths in finance",
+        "zh": "金融中的数学"
+      },
+      "desc": {
+        "en": "Taught with people from Wall Street.",
+        "zh": "与华尔街从业者共同授课。"
+      },
+      "url": "https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/",
+      "code": "18.S096"
+    },
+    {
+      "id": 20,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "bu"
+      ],
+      "title": {
+        "en": "Blockchain and money",
+        "zh": "区块链与货币"
+      },
+      "desc": {
+        "en": "What is real and what is noise.",
+        "zh": "什么是真实，什么是噪音。"
+      },
+      "url": "https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/",
+      "topics": [
+        {
+          "en": "What money is",
+          "zh": "货币是什么"
+        },
+        {
+          "en": "Hash functions",
+          "zh": "哈希函数"
+        },
+        {
+          "en": "Smart contracts",
+          "zh": "智能合约"
+        },
+        {
+          "en": "Finance use cases",
+          "zh": "金融应用"
+        }
+      ],
+      "code": "15.S12"
+    },
+    {
+      "id": 21,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Programming methodology, CS106A",
+        "zh": "编程方法，CS106A"
+      },
+      "desc": {
+        "zh": "用 Java 练习程序分解、数据结构与面向对象设计。",
+        "en": "Practice decomposition, data structures and object-oriented design with Java."
+      },
+      "url": "https://see.stanford.edu/Course/CS106A",
+      "topics": [
+        {
+          "en": "Karel the robot",
+          "zh": "机器人 Karel"
+        },
+        {
+          "en": "Variables",
+          "zh": "变量"
+        },
+        {
+          "en": "Objects",
+          "zh": "对象"
+        },
+        {
+          "en": "Your first big programs",
+          "zh": "你的第一个较大程序"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PL84A56BC7F4A1F852"
+    },
+    {
+      "id": 22,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Programming abstractions, CS106B",
+        "zh": "编程抽象，CS106B"
+      },
+      "desc": {
+        "en": "Part two, with homework and exams.",
+        "zh": "第二部分，含作业与考试。"
+      },
+      "url": "https://see.stanford.edu/Course/CS106B"
+    },
+    {
+      "id": 23,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Programming paradigms, CS107",
+        "zh": "编程范式，CS107"
+      },
+      "desc": {
+        "en": "What happens under the code.",
+        "zh": "代码之下究竟发生了什么。"
+      },
+      "url": "https://see.stanford.edu/Course/CS107",
+      "topics": [
+        {
+          "en": "Memory",
+          "zh": "内存"
+        },
+        {
+          "en": "Pointers",
+          "zh": "指针"
+        },
+        {
+          "en": "Assembly",
+          "zh": "汇编"
+        },
+        {
+          "en": "Many tasks at once",
+          "zh": "同时处理多项任务"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Algorithms, part 1",
+        "zh": "算法，第一部分"
+      },
+      "desc": {
+        "en": "Clear and calm lessons.",
+        "zh": "清晰而从容的讲解。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLXFMmlk03Dt7Q0xr1PIAriY5623cKiH7V"
+    },
+    {
+      "id": 25,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Algorithms, part 2",
+        "zh": "算法，第二部分"
+      },
+      "desc": {
+        "en": "Harder problems, same clear voice.",
+        "zh": "更难的问题，同样清晰的讲解。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLXFMmlk03Dt5EMI2s2WQBsLsZl7A5HEK6"
+    },
+    {
+      "id": 26,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Databases",
+        "zh": "数据库"
+      },
+      "desc": {
+        "en": "Store and find data the right way.",
+        "zh": "正确地存储与查找数据。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3",
+      "topics": [
+        {
+          "en": "Relational model",
+          "zh": "关系模型"
+        },
+        {
+          "en": "SQL",
+          "zh": "SQL"
+        },
+        {
+          "en": "Good design",
+          "zh": "良好设计"
+        },
+        {
+          "en": "Transactions",
+          "zh": "事务"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "en": "Statistical learning with Python",
+        "zh": "用 Python 做统计学习"
+      },
+      "desc": {
+        "en": "AI for people who like real data.",
+        "zh": "面向喜欢真实数据的人的人工智能课。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPP6braWoRt5UCXYZ71GZIQ"
+    },
+    {
+      "id": 28,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Artificial intelligence, CS221",
+        "zh": "人工智能，CS221"
+      },
+      "desc": {
+        "zh": "从搜索与约束满足到不确定性下的决策。",
+        "en": "Study search, constraints and decision-making under uncertainty."
+      },
+      "url": "https://cs221.stanford.edu/",
+      "topics": [
+        {
+          "en": "Search",
+          "zh": "搜索"
+        },
+        {
+          "en": "Learning",
+          "zh": "学习"
+        },
+        {
+          "en": "Markov models",
+          "zh": "马尔可夫模型"
+        },
+        {
+          "en": "Logic",
+          "zh": "逻辑"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN"
+    },
+    {
+      "id": 29,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning, CS229",
+        "zh": "机器学习，CS229"
+      },
+      "desc": {
+        "zh": "学习监督学习、无监督学习和模型评估。",
+        "en": "Explore supervised and unsupervised learning and model evaluation."
+      },
+      "url": "https://cs229.stanford.edu/",
+      "topics": [
+        {
+          "en": "Regression",
+          "zh": "回归"
+        },
+        {
+          "en": "Classification",
+          "zh": "分类"
+        },
+        {
+          "en": "Neural networks",
+          "zh": "神经网络"
+        },
+        {
+          "en": "Reinforcement learning",
+          "zh": "强化学习"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU"
+    },
+    {
+      "id": 30,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning, CS230",
+        "zh": "深度学习，CS230"
+      },
+      "desc": {
+        "zh": "围绕深度神经网络的训练和项目实践。",
+        "en": "Explore training deep networks and developing a project."
+      },
+      "url": "https://cs230.stanford.edu/",
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X"
+    },
+    {
+      "id": 32,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Computer vision, CS231n",
+        "zh": "计算机视觉，CS231n"
+      },
+      "desc": {
+        "zh": "从图像分类到目标检测与视觉模型。",
+        "en": "Explore image classification, object detection and vision models."
+      },
+      "url": "https://cs231n.stanford.edu/",
+      "topics": [
+        {
+          "en": "Image classification",
+          "zh": "图像分类"
+        },
+        {
+          "en": "Convolutions",
+          "zh": "卷积"
+        },
+        {
+          "en": "Object detection",
+          "zh": "目标检测"
+        },
+        {
+          "en": "Generating images",
+          "zh": "生成图像"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16"
+    },
+    {
+      "id": 33,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "bu",
+        "cs"
+      ],
+      "title": {
+        "en": "Game theory and algorithms",
+        "zh": "博弈论与算法"
+      },
+      "desc": {
+        "en": "Auctions, markets and smart choices.",
+        "zh": "拍卖、市场与聪明的选择。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLEGCF-WLh2RJBqmxvZ0_ie-mleCFhi2N4"
+    },
+    {
+      "id": 37,
+      "section": "course",
+      "uni": "harvard",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "CS50 SQL",
+        "zh": "CS50 SQL"
+      },
+      "desc": {
+        "en": "Databases, only that.",
+        "zh": "专门讲数据库。"
+      },
+      "url": "https://cs50.harvard.edu/sql/",
+      "code": "CS50 SQL"
+    },
+    {
+      "id": 38,
+      "section": "course",
+      "uni": "harvard",
+      "subjects": [
+        "ma",
+        "ai"
+      ],
+      "title": {
+        "en": "Probability, Stat 110",
+        "zh": "概率论，Stat 110"
+      },
+      "desc": {
+        "zh": "借助条件概率、随机变量与分布理解不确定性。",
+        "en": "Use conditional probability, random variables and distributions to reason about uncertainty."
+      },
+      "url": "https://stat110.hsites.harvard.edu/",
+      "topics": [
+        {
+          "en": "Conditional probability",
+          "zh": "条件概率"
+        },
+        {
+          "en": "Random variables",
+          "zh": "随机变量"
+        },
+        {
+          "en": "Expectation",
+          "zh": "期望"
+        },
+        {
+          "en": "Markov chains",
+          "zh": "马尔可夫链"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6ht66KWxbzTIo",
+      "code": "STAT 110"
+    },
+    {
+      "id": 39,
+      "section": "course",
+      "uni": "harvard",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "CS50 Web",
+        "zh": "CS50 Web"
+      },
+      "desc": {
+        "en": "Build real web apps.",
+        "zh": "构建真正的网页应用。"
+      },
+      "url": "https://cs50.harvard.edu/web/",
+      "topics": [
+        {
+          "en": "HTML and Git",
+          "zh": "HTML 与 Git"
+        },
+        {
+          "en": "Django",
+          "zh": "Django"
+        },
+        {
+          "en": "JavaScript",
+          "zh": "JavaScript"
+        },
+        {
+          "en": "Testing",
+          "zh": "测试"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "section": "course",
+      "uni": "harvard",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "zh": "数据科学 CS109",
+        "en": "Data Science, CS109"
+      },
+      "desc": {
+        "zh": "课程主页提供不同学期的课程入口，视频版本可能不同。",
+        "en": "Browse course editions by term. The video series may cover an earlier edition."
+      },
+      "url": "https://cs109.org/",
+      "video": "https://www.youtube.com/playlist?list=PLb4G5axmLqiuneCqlJD2bYFkBwHuOzKus"
+    },
+    {
+      "id": 42,
+      "section": "course",
+      "uni": "harvard",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Advanced algorithms, CS224",
+        "zh": "高级算法，CS224"
+      },
+      "desc": {
+        "en": "For people who want the hard stuff.",
+        "zh": "给想挑战难题的人。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf"
+    },
+    {
+      "id": 43,
+      "section": "course",
+      "uni": "harvard",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Information theory at Harvard",
+        "zh": "哈佛信息论"
+      },
+      "desc": {
+        "en": "What a bit really is.",
+        "zh": "一个比特究竟是什么。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLDEN2FPNHwVZKAFqfFl1b_NNAESTJwV9o"
+    },
+    {
+      "id": 45,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Physics 1",
+        "zh": "物理 1"
+      },
+      "desc": {
+        "en": "Ramamurti Shankar at the blackboard.",
+        "zh": "Ramamurti Shankar 在黑板前授课。"
+      },
+      "url": "https://oyc.yale.edu/physics/phys-200",
+      "code": "PHYS 200"
+    },
+    {
+      "id": 47,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "en": "Political philosophy",
+        "zh": "政治哲学"
+      },
+      "desc": {
+        "en": "From Plato to today.",
+        "zh": "从柏拉图到今天。"
+      },
+      "url": "https://oyc.yale.edu/political-science/plsc-114",
+      "code": "PLSC 114"
+    },
+    {
+      "id": 48,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Physics 2",
+        "zh": "物理 2"
+      },
+      "desc": {
+        "en": "Electricity, light and quantum.",
+        "zh": "电、光与量子。"
+      },
+      "url": "https://oyc.yale.edu/physics/phys-201",
+      "code": "PHYS 201"
+    },
+    {
+      "id": 50,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "ch"
+      ],
+      "title": {
+        "zh": "有机化学 I",
+        "en": "Freshman Organic Chemistry I"
+      },
+      "desc": {
+        "en": "The chemistry of life.",
+        "zh": "生命的化学。"
+      },
+      "url": "https://oyc.yale.edu/chemistry/chem-125a",
+      "code": "CHEM 125A"
+    },
+    {
+      "id": 54,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "bu"
+      ],
+      "title": {
+        "en": "Financial theory",
+        "zh": "金融理论"
+      },
+      "desc": {
+        "en": "The maths behind the money.",
+        "zh": "金钱背后的数学。"
+      },
+      "url": "https://oyc.yale.edu/economics/econ-251",
+      "code": "ECON 251"
+    },
+    {
+      "id": 55,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "li"
+      ],
+      "title": {
+        "en": "Evolution and ecology",
+        "zh": "进化与生态学"
+      },
+      "desc": {
+        "en": "Why life looks like this.",
+        "zh": "生命为何呈现今天的样子。"
+      },
+      "url": "https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122",
+      "code": "EEB 122"
+    },
+    {
+      "id": 59,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "bu",
+        "hu"
+      ],
+      "title": {
+        "en": "Capitalism",
+        "zh": "资本主义"
+      },
+      "desc": {
+        "en": "Success, crisis and reform.",
+        "zh": "成功、危机与改革。"
+      },
+      "url": "https://oyc.yale.edu/political-science/plsc-270",
+      "code": "PLSC 270"
+    },
+    {
+      "id": 60,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "li"
+      ],
+      "title": {
+        "en": "Biomedical engineering",
+        "zh": "生物医学工程"
+      },
+      "desc": {
+        "en": "Medicine that people design.",
+        "zh": "由人设计的医学。"
+      },
+      "url": "https://oyc.yale.edu/biomedical-engineering/beng-100",
+      "code": "BENG 100"
+    },
+    {
+      "id": 61,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "li",
+        "hu"
+      ],
+      "title": {
+        "en": "Epidemics since 1600",
+        "zh": "1600 年以来的流行病"
+      },
+      "desc": {
+        "en": "How disease changed the world.",
+        "zh": "疾病如何改变世界。"
+      },
+      "url": "https://oyc.yale.edu/history/hist-234",
+      "code": "HIST 234"
+    },
+    {
+      "id": 63,
+      "section": "course",
+      "uni": "yale",
+      "subjects": [
+        "hu",
+        "li"
+      ],
+      "title": {
+        "en": "Science of human nature",
+        "zh": "人性的科学"
+      },
+      "desc": {
+        "en": "Old philosophy meets new science.",
+        "zh": "古老哲学遇见新科学。"
+      },
+      "url": "https://oyc.yale.edu/philosophy/phil-181",
+      "code": "PHIL 181"
+    },
+    {
+      "id": 64,
+      "section": "book",
+      "uni": "princeton",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "计算机科学入门配套网站",
+        "en": "Computer Science Companion"
+      },
+      "desc": {
+        "zh": "普林斯顿 Java 教材的章节摘要、示例和练习。",
+        "en": "Chapter summaries, examples and exercises for Princeton’s Java textbook."
+      },
+      "url": "https://introcs.cs.princeton.edu/java/home/"
+    },
+    {
+      "id": 65,
+      "section": "book",
+      "uni": "princeton",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "算法（第 4 版）配套网站",
+        "en": "Algorithms, 4th Edition Companion"
+      },
+      "desc": {
+        "zh": "按章节查找算法说明、示例代码和练习。",
+        "en": "Browse summaries, sample code and exercises by chapter."
+      },
+      "url": "https://algs4.cs.princeton.edu/home/"
+    },
+    {
+      "id": 66,
+      "section": "course",
+      "uni": "princeton",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Algorithms lectures",
+        "zh": "算法讲座"
+      },
+      "desc": {
+        "en": "Videos and slides for the book.",
+        "zh": "配合教材的视频与幻灯片。"
+      },
+      "url": "https://algs4.cs.princeton.edu/lectures/"
+    },
+    {
+      "id": 67,
+      "section": "book",
+      "uni": "princeton",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Analysis of algorithms",
+        "zh": "算法分析"
+      },
+      "desc": {
+        "en": "Why fast code is fast.",
+        "zh": "快速的代码为何快。"
+      },
+      "url": "https://aofa.cs.princeton.edu/home/"
+    },
+    {
+      "id": 69,
+      "section": "book",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "编写程序",
+        "en": "Composing Programs"
+      },
+      "desc": {
+        "zh": "伯克利 CS61A 配套教材，使用 Python 介绍抽象与解释器。",
+        "en": "A Python-based text on abstraction and interpreters used in CS61A."
+      },
+      "url": "https://www.composingprograms.com/"
+    },
+    {
+      "id": 72,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "ma",
+        "cs"
+      ],
+      "title": {
+        "zh": "数据科学原理与技术 Data 100",
+        "en": "Principles and Techniques of Data Science"
+      },
+      "desc": {
+        "zh": "按学期查找数据清洗、建模与可视化材料。",
+        "en": "Find course materials on cleaning data, modeling and visualization by semester."
+      },
+      "url": "https://ds100.org/",
+      "video": "https://www.youtube.com/playlist?list=PLIygTcviGPKBzDKR72ILypzPQZ_Cz6HcH"
+    },
+    {
+      "id": 73,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Artificial intelligence, CS188",
+        "zh": "人工智能，CS188"
+      },
+      "desc": {
+        "en": "Search, games and learning.",
+        "zh": "搜索、博弈与学习。"
+      },
+      "url": "https://inst.eecs.berkeley.edu/~cs188/",
+      "topics": [
+        {
+          "en": "Search",
+          "zh": "搜索"
+        },
+        {
+          "en": "Games",
+          "zh": "博弈"
+        },
+        {
+          "en": "Bayes nets",
+          "zh": "贝叶斯网络"
+        },
+        {
+          "en": "Learning",
+          "zh": "学习"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PLp8QV47qJEg7WWVg_5eOECzVPpy23UjJz"
+    },
+    {
+      "id": 74,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Operating systems, CS162",
+        "zh": "操作系统，CS162"
+      },
+      "desc": {
+        "en": "What runs under your apps.",
+        "zh": "应用之下运行的是什么。"
+      },
+      "url": "https://cs162.org/",
+      "topics": [
+        {
+          "en": "Processes",
+          "zh": "进程"
+        },
+        {
+          "en": "Scheduling",
+          "zh": "调度"
+        },
+        {
+          "en": "Memory",
+          "zh": "内存"
+        },
+        {
+          "en": "File systems",
+          "zh": "文件系统"
+        }
+      ],
+      "video": "https://www.youtube.com/playlist?list=PLF2K2xZjNEf97A_uBCwEl61sdxWVP7VWC"
+    },
+    {
+      "id": 75,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning, CS189",
+        "zh": "机器学习，CS189"
+      },
+      "desc": {
+        "en": "The deep version.",
+        "zh": "更深入的版本。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLCuQm2FL98HTlRmlwMk2AuFEM9n1c06HE"
+    },
+    {
+      "id": 76,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Software engineering, CS169",
+        "zh": "软件工程，CS169"
+      },
+      "desc": {
+        "en": "Build software with a team.",
+        "zh": "与团队一起构建软件。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIxCKgzL0uysjsAtfY3JawLS"
+    },
+    {
+      "id": 77,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Principles of computing",
+        "zh": "计算原理"
+      },
+      "desc": {
+        "en": "New lectures, Spring 2026.",
+        "zh": "新讲座，2026 年春季。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLB27aM0tkAQs"
+    },
+    {
+      "id": 78,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Software construction",
+        "zh": "软件构造"
+      },
+      "desc": {
+        "en": "Write code other people can read.",
+        "zh": "写出别人也能读懂的代码。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLBDTyW_Uan_k"
+    },
+    {
+      "id": 79,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Database systems",
+        "zh": "数据库系统"
+      },
+      "desc": {
+        "en": "How a database is built inside. 2025.",
+        "zh": "数据库内部如何构建。2025 年。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5"
+    },
+    {
+      "id": 80,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning",
+        "zh": "机器学习"
+      },
+      "desc": {
+        "en": "Full class, 10-601.",
+        "zh": "完整课程，10-601。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL7k0r4t5c10-g7CWCnHfZOAxLaiNinChk"
+    },
+    {
+      "id": 81,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Software architecture",
+        "zh": "软件架构"
+      },
+      "desc": {
+        "en": "Plan big systems. Spring 2026.",
+        "zh": "规划大型系统。2026 年春季。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLBXWgYnejeLU"
+    },
+    {
+      "id": 82,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "深度学习导论",
+        "en": "Introduction to Deep Learning"
+      },
+      "desc": {
+        "zh": "查阅神经网络、序列模型和深度学习实践材料。",
+        "en": "Explore neural networks, sequence models and applied deep learning."
+      },
+      "url": "https://deeplearning.cs.cmu.edu/",
+      "video": "https://www.youtube.com/playlist?list=PLp-0K3kfddPxUJzAW0KxNNjGiK_hISFas",
+      "code": "11-785"
+    },
+    {
+      "id": 83,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "AI agents",
+        "zh": "人工智能智能体"
+      },
+      "desc": {
+        "en": "AI that does the work.",
+        "zh": "能够完成工作的人工智能。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLf0BEPn2BGr0"
+    },
+    {
+      "id": 84,
+      "section": "course",
+      "uni": "cmu",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning in production",
+        "zh": "生产环境中的机器学习"
+      },
+      "desc": {
+        "en": "From a demo to a real product.",
+        "zh": "从演示走向真实产品。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLDOc_XHH9ABE"
+    },
+    {
+      "id": 87,
+      "section": "library",
+      "uni": "oxford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "牛津数学播客合集",
+        "en": "Mathematics at Oxford"
+      },
+      "desc": {
+        "zh": "按数学主题浏览牛津大学的讲座与访谈。",
+        "en": "Browse mathematics lectures and interviews from Oxford."
+      },
+      "url": "https://podcasts.ox.ac.uk/keywords/mathematics"
+    },
+    {
+      "id": 88,
+      "section": "course",
+      "uni": "oxford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Algorithms and data structures",
+        "zh": "算法与数据结构"
+      },
+      "desc": {
+        "en": "New lectures, 2026.",
+        "zh": "新讲座，2026 年。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLzZlJT-UOiwDCw7TDmww4hk5waSTkjhDh"
+    },
+    {
+      "id": 89,
+      "section": "course",
+      "uni": "oxford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning at Oxford",
+        "zh": "牛津深度学习"
+      },
+      "desc": {
+        "en": "By Nando de Freitas.",
+        "zh": "Nando de Freitas 主讲。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLE6Wd9FR--EfW8dtjAuPoTuPcqmOV53Fu",
+      "topics": [
+        {
+          "en": "Linear models",
+          "zh": "线性模型"
+        },
+        {
+          "en": "Neural networks",
+          "zh": "神经网络"
+        },
+        {
+          "en": "Recurrent networks",
+          "zh": "循环网络"
+        },
+        {
+          "en": "Reinforcement learning",
+          "zh": "强化学习"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "section": "book",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Dynamics and relativity",
+        "zh": "动力学与相对论"
+      },
+      "desc": {
+        "en": "Lecture notes by David Tong, with tasks.",
+        "zh": "David Tong 的讲义，含习题。"
+      },
+      "url": "https://www.damtp.cam.ac.uk/user/tong/relativity.html",
+      "topics": [
+        {
+          "en": "Newton’s laws",
+          "zh": "牛顿定律"
+        },
+        {
+          "en": "Orbits",
+          "zh": "轨道"
+        },
+        {
+          "en": "Rotating frames",
+          "zh": "旋转参考系"
+        },
+        {
+          "en": "Special relativity",
+          "zh": "狭义相对论"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "section": "book",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Quantum mechanics",
+        "zh": "量子力学"
+      },
+      "desc": {
+        "en": "The first quantum course at Cambridge.",
+        "zh": "剑桥的第一门量子课程。"
+      },
+      "url": "https://www.damtp.cam.ac.uk/user/tong/quantum.html",
+      "topics": [
+        {
+          "en": "Wavefunctions",
+          "zh": "波函数"
+        },
+        {
+          "en": "Operators",
+          "zh": "算符"
+        },
+        {
+          "en": "Uncertainty",
+          "zh": "不确定性原理"
+        },
+        {
+          "en": "Hydrogen",
+          "zh": "氢原子"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "section": "book",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Classical dynamics",
+        "zh": "经典动力学"
+      },
+      "desc": {
+        "en": "The elegant way to do mechanics.",
+        "zh": "力学的优雅表述。"
+      },
+      "url": "https://www.damtp.cam.ac.uk/user/tong/dynamics.htm"
+    },
+    {
+      "id": 93,
+      "section": "course",
+      "uni": "cambridge",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "en": "Information theory",
+        "zh": "信息论"
+      },
+      "desc": {
+        "en": "By David MacKay. A classic.",
+        "zh": "David MacKay 主讲，一部经典。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLruBu5BI5n4aFpG32iMbdWoRVAA-Vcso6",
+      "topics": [
+        {
+          "en": "Entropy",
+          "zh": "熵"
+        },
+        {
+          "en": "Data compression",
+          "zh": "数据压缩"
+        },
+        {
+          "en": "Noisy channels",
+          "zh": "有噪信道"
+        },
+        {
+          "en": "Neural networks",
+          "zh": "神经网络"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "section": "book",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Topics in quantum mechanics",
+        "zh": "量子力学专题"
+      },
+      "desc": {
+        "en": "For the final year.",
+        "zh": "面向最后一年。"
+      },
+      "url": "https://www.damtp.cam.ac.uk/user/tong/topicsinqm.html"
+    },
+    {
+      "id": 95,
+      "section": "course",
+      "uni": "cambridge",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "en": "Statistical learning in practice",
+        "zh": "实践中的统计学习"
+      },
+      "desc": {
+        "en": "Methods that work on real data.",
+        "zh": "能用于真实数据的方法。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLn1JSlh3WT_b7sMBktkAgV9-cP052JFhb"
+    },
+    {
+      "id": 97,
+      "section": "course",
+      "uni": "caltech",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "The Mechanical Universe",
+        "zh": "力学宇宙"
+      },
+      "desc": {
+        "en": "A beautiful TV course in 52 parts.",
+        "zh": "一套精美的 52 集电视课程。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL8_xPU5epJddRABXqJ5h5G0dk-XGtA5cZ"
+    },
+    {
+      "id": 98,
+      "section": "book",
+      "uni": "caltech",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "The Feynman Lectures, volume 2",
+        "zh": "费曼物理学讲义，第二卷"
+      },
+      "desc": {
+        "en": "Electricity and magnetism.",
+        "zh": "电与磁。"
+      },
+      "url": "https://www.feynmanlectures.caltech.edu/II_toc.html"
+    },
+    {
+      "id": 99,
+      "section": "book",
+      "uni": "caltech",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "The Feynman Lectures, volume 3",
+        "zh": "费曼物理学讲义，第三卷"
+      },
+      "desc": {
+        "en": "Quantum mechanics.",
+        "zh": "量子力学。"
+      },
+      "url": "https://www.feynmanlectures.caltech.edu/III_toc.html"
+    },
+    {
+      "id": 100,
+      "section": "course",
+      "uni": "caltech",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Learning from data",
+        "zh": "从数据中学习"
+      },
+      "desc": {
+        "en": "18 lectures and homework.",
+        "zh": "18 讲及作业。"
+      },
+      "url": "https://work.caltech.edu/telecourse"
+    },
+    {
+      "id": 101,
+      "section": "course",
+      "uni": "caltech",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning, CS155",
+        "zh": "机器学习，CS155"
+      },
+      "desc": {
+        "en": "2023 lectures.",
+        "zh": "2023 年讲座。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLu5yXJ11s4r-nBlojSQC9seeUF1IxX-_z"
+    },
+    {
+      "id": 102,
+      "section": "course",
+      "uni": "imperial",
+      "subjects": [
+        "ma",
+        "ai"
+      ],
+      "title": {
+        "en": "Linear algebra for AI",
+        "zh": "面向人工智能的线性代数"
+      },
+      "desc": {
+        "en": "Vectors and matrices, short and clear.",
+        "zh": "向量与矩阵，简短而清楚。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z1_o1ztXTKWPrShrMrBLo5P3",
+      "topics": [
+        {
+          "en": "Vectors",
+          "zh": "向量"
+        },
+        {
+          "en": "Matrices",
+          "zh": "矩阵"
+        },
+        {
+          "en": "Eigenvectors",
+          "zh": "特征向量"
+        },
+        {
+          "en": "PageRank",
+          "zh": "PageRank"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "section": "course",
+      "uni": "imperial",
+      "subjects": [
+        "ma",
+        "ai"
+      ],
+      "title": {
+        "en": "Calculus for AI",
+        "zh": "面向人工智能的微积分"
+      },
+      "desc": {
+        "en": "How a neural network learns from its mistakes.",
+        "zh": "神经网络如何从错误中学习。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z193BBzS0Ln8NnqQmzimTW23",
+      "topics": [
+        {
+          "en": "Derivatives",
+          "zh": "导数"
+        },
+        {
+          "en": "Chain rule",
+          "zh": "链式法则"
+        },
+        {
+          "en": "Gradient descent",
+          "zh": "梯度下降"
+        },
+        {
+          "en": "Fitting data",
+          "zh": "拟合数据"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "section": "course",
+      "uni": "imperial",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning at Imperial",
+        "zh": "帝国理工深度学习"
+      },
+      "desc": {
+        "en": "Short videos by Bernhard Kainz.",
+        "zh": "Bernhard Kainz 的短视频。"
+      },
+      "url": "https://wp.doc.ic.ac.uk/bkainz/?p=1284",
+      "topics": [
+        {
+          "en": "Convolutions",
+          "zh": "卷积"
+        },
+        {
+          "en": "ResNet",
+          "zh": "ResNet"
+        },
+        {
+          "en": "Activation functions",
+          "zh": "激活函数"
+        },
+        {
+          "en": "U-Net",
+          "zh": "U-Net"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "section": "course",
+      "uni": "imperial",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep graph learning",
+        "zh": "深度图学习"
+      },
+      "desc": {
+        "en": "AI for networks. 2025 lectures.",
+        "zh": "面向网络的人工智能。2025 年讲座。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLug43ldmRSo14Y_vt7S6vanPGh-JpHR7T"
+    },
+    {
+      "id": 107,
+      "section": "course",
+      "uni": "oxford",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Quantum mechanics at Oxford",
+        "zh": "牛津量子力学"
+      },
+      "desc": {
+        "en": "The full lecture series.",
+        "zh": "完整讲座系列。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLOarn8QL6W_ImlqPOMluvxIUx9hkWMiTY",
+      "topics": [
+        {
+          "en": "Probability amplitudes",
+          "zh": "概率幅"
+        },
+        {
+          "en": "Operators",
+          "zh": "算符"
+        },
+        {
+          "en": "Spin",
+          "zh": "自旋"
+        },
+        {
+          "en": "The hydrogen atom",
+          "zh": "氢原子"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "section": "course",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Quantum field theory",
+        "zh": "量子场论"
+      },
+      "desc": {
+        "en": "The deepest class on this page.",
+        "zh": "本目录中最深入的一门课。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLGqzsq0erqU4nc3E6Ot1bhSYkAUL6xe9u",
+      "topics": [
+        {
+          "en": "Classical fields",
+          "zh": "经典场"
+        },
+        {
+          "en": "Free fields",
+          "zh": "自由场"
+        },
+        {
+          "en": "Interactions",
+          "zh": "相互作用"
+        },
+        {
+          "en": "Feynman diagrams",
+          "zh": "费曼图"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "section": "course",
+      "uni": "eth",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "How a computer works",
+        "zh": "计算机如何工作"
+      },
+      "desc": {
+        "en": "From a switch to a processor.",
+        "zh": "从开关到处理器。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL5Q2soXY2Zi_FRrloMa2fUYWPGiZUBQo2",
+      "topics": [
+        {
+          "en": "Transistors and gates",
+          "zh": "晶体管与逻辑门"
+        },
+        {
+          "en": "Memory",
+          "zh": "内存"
+        },
+        {
+          "en": "The processor",
+          "zh": "处理器"
+        },
+        {
+          "en": "Making it fast",
+          "zh": "让它更快"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "section": "course",
+      "uni": "eth",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computer architecture",
+        "zh": "计算机体系结构"
+      },
+      "desc": {
+        "en": "Memory, speed and modern chips.",
+        "zh": "内存、速度与现代芯片。"
+      },
+      "url": "https://safari.ethz.ch/architecture/fall2022/doku.php?id=start",
+      "topics": [
+        {
+          "en": "Memory systems",
+          "zh": "存储系统"
+        },
+        {
+          "en": "Caches",
+          "zh": "缓存"
+        },
+        {
+          "en": "Graphics processors",
+          "zh": "图形处理器"
+        },
+        {
+          "en": "Modern research",
+          "zh": "现代研究"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "section": "course",
+      "uni": "eth",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Introduction to machine learning",
+        "zh": "机器学习导论"
+      },
+      "desc": {
+        "en": "Full class from Zurich.",
+        "zh": "来自苏黎世的完整课程。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLzn6LN6WhlN273tsqyfdrBUsA-o5nUESV",
+      "topics": [
+        {
+          "en": "Regression",
+          "zh": "回归"
+        },
+        {
+          "en": "Classification",
+          "zh": "分类"
+        },
+        {
+          "en": "Kernels",
+          "zh": "核方法"
+        },
+        {
+          "en": "Clustering",
+          "zh": "聚类"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "section": "course",
+      "uni": "eth",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Information retrieval",
+        "zh": "信息检索"
+      },
+      "desc": {
+        "en": "How search engines find things.",
+        "zh": "搜索引擎如何找到内容。"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLzn6LN6WhlN1ktkDvNurPSDwTQ_oGQisn"
+    },
+    {
+      "id": 113,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Advanced algorithms, big data edition",
+        "zh": "高级算法：大数据版"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL2SOU6wwxB0v1kQTpqpuu5kEJo2i-iUyf"
+    },
+    {
+      "id": 114,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "AI safety, 2025",
+        "zh": "人工智能安全，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL_b4B2IWlal3j01Rbj5ebT663E7x4bl_W"
+    },
+    {
+      "id": 115,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Building dynamic websites",
+        "zh": "构建动态网站"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLERAEIq9URVfhQWz2mnZgFDvzRs6Zeaui"
+    },
+    {
+      "id": 116,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "bu",
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning for economics",
+        "zh": "面向经济学的深度学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLGTgQIsun7ueGTRzDlBWqgX6xBlMce-QC"
+    },
+    {
+      "id": 117,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Innovative computing",
+        "zh": "创新计算"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLE3E96113F544495A"
+    },
+    {
+      "id": 118,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Abstract algebra",
+        "zh": "抽象代数"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLelIK3uylPMGzHBuR3hLMHrYfMqWWsmx5"
+    },
+    {
+      "id": 119,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Sets, counting and probability",
+        "zh": "集合、计数与概率"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLelIK3uylPMFx0ChiZsKts8cs46wu9CJb"
+    },
+    {
+      "id": 120,
+      "section": "lecture",
+      "uni": "harvard",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Lie groups",
+        "zh": "李群"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLelIK3uylPMG3iyQ_SJYqeyjmeNC2QC3L"
+    },
+    {
+      "id": 121,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "A second course in algorithms",
+        "zh": "算法第二课"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLEGCF-WLh2RJh2yDxlJJjnKswWdoO8gAc"
+    },
+    {
+      "id": 122,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Parallel computing with GPUs",
+        "zh": "GPU 并行计算"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLAtMgFDMfGy2mysjPHN_d1cf9sR1muRkq"
+    },
+    {
+      "id": 123,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning, Summer 2019",
+        "zh": "机器学习，2019 年夏季"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNH7qL6-efu_q2_bPuy0adh"
+    },
+    {
+      "id": 124,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "en": "Machine learning theory",
+        "zh": "机器学习理论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rP8nAmISxFINlGKSK4rbLKh"
+    },
+    {
+      "id": 125,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "First steps in machine learning, EE104",
+        "zh": "机器学习第一步，EE104"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rN_Uy7_wmS051_q1d6akXmK"
+    },
+    {
+      "id": 126,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning by Andrew Ng, 2018",
+        "zh": "吴恩达深度学习，2018"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOABXSygHTsbvUz4G_YQhOb"
+    },
+    {
+      "id": 127,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "强化学习",
+        "en": "Reinforcement Learning"
+      },
+      "desc": {
+        "zh": "从马尔可夫决策过程到策略优化，另附 2024 年录像。",
+        "en": "From Markov decision processes to policy optimization, with separate 2024 recordings."
+      },
+      "url": "https://web.stanford.edu/class/cs234/",
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX",
+      "code": "CS234"
+    },
+    {
+      "id": 128,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep reinforcement learning",
+        "zh": "深度强化学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPwxE0ONYRa_itZFdaKCylL"
+    },
+    {
+      "id": 129,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Learning many tasks at once, 2019",
+        "zh": "同时学习多项任务，2019"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMC6zfYmnD7UG3LVvwaITY5"
+    },
+    {
+      "id": 130,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Learning many tasks at once, 2022",
+        "zh": "同时学习多项任务，2022"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNjRoawgt72BBNwL2V7doGI"
+    },
+    {
+      "id": 131,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Language and deep learning, 2019",
+        "zh": "语言与深度学习，2019"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOhcuXMZkNm7j3fVwBBY42z"
+    },
+    {
+      "id": 132,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "自然语言理解",
+        "en": "Natural Language Understanding"
+      },
+      "desc": {
+        "zh": "通过语义表示和推理任务研究语言理解。",
+        "en": "Study meaning through representation and inference tasks."
+      },
+      "url": "https://web.stanford.edu/class/cs224u/",
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rOwvldxftJTmoR3kRcWkJBp",
+      "code": "CS224U"
+    },
+    {
+      "id": 133,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Transformers United",
+        "zh": "Transformer 专题"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM"
+    },
+    {
+      "id": 134,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "深度生成模型",
+        "en": "Deep Generative Models"
+      },
+      "desc": {
+        "zh": "比较不同生成模型及其概率基础。",
+        "en": "Compare generative models and their probabilistic foundations."
+      },
+      "url": "https://cs236.stanford.edu/",
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8",
+      "code": "CS236"
+    },
+    {
+      "id": 135,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "AI agents that improve themselves, 2025",
+        "zh": "能够自我改进的人工智能智能体，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLangBM27OtEA"
+    },
+    {
+      "id": 136,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Engineering AI agents, 2026",
+        "zh": "人工智能智能体工程，2026"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLPRcF5HR02_U"
+    },
+    {
+      "id": 138,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Transformers and chat AI, 2025",
+        "zh": "Transformer 与对话式人工智能，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rObv1FMizXqumgVVdzX4_05"
+    },
+    {
+      "id": 139,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Diffusion and image models",
+        "zh": "扩散模型与图像模型"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNdy8rt2rZ4T2xM0OjADnfu"
+    },
+    {
+      "id": 140,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Computer vision by Karpathy, 2016",
+        "zh": "Karpathy 计算机视觉，2016"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv"
+    },
+    {
+      "id": 141,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Convex optimization 1, Stephen Boyd",
+        "zh": "凸优化 1，Stephen Boyd"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMJqxxviPa4AmDClvcbHi6h"
+    },
+    {
+      "id": 142,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Convex optimization 2",
+        "zh": "凸优化 2"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLGrZHfnLv54ksX-0TMKYPCZDx9NZyYh9c"
+    },
+    {
+      "id": 143,
+      "section": "course",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "图机器学习",
+        "en": "Machine Learning with Graphs"
+      },
+      "desc": {
+        "zh": "学习图表示、节点分类与图神经网络。",
+        "en": "Study graph representations, node classification and graph neural networks."
+      },
+      "url": "https://cs224w.stanford.edu/",
+      "video": "https://www.youtube.com/playlist?list=PLoROMvodv4rPLKxIpqhjhPgdQy7imNkDn",
+      "code": "CS224W"
+    },
+    {
+      "id": 144,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computer networks",
+        "zh": "计算机网络"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL6RdenZrxrw9inR-IJv-erlOKRHjymxMN"
+    },
+    {
+      "id": 145,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Probability for computer scientists",
+        "zh": "面向计算机科学家的概率"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg"
+    },
+    {
+      "id": 146,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Applied linear algebra",
+        "zh": "应用线性代数"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMz-WbFQtNUsUElIh2cPmN9"
+    },
+    {
+      "id": 147,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ma",
+        "cs"
+      ],
+      "title": {
+        "en": "Algebraic coding theory",
+        "zh": "代数编码理论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLkvhuSoxwjI_UudECvFYArvG0cLbFlzSr"
+    },
+    {
+      "id": 148,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Parallel computing, 2023",
+        "zh": "并行计算，2023"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp"
+    },
+    {
+      "id": 149,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Web security",
+        "zh": "网络安全"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL1y1iaEtjSYiiSGVlL1cHsXN_kvJOOhu-"
+    },
+    {
+      "id": 150,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Geometry for computer science",
+        "zh": "计算机科学中的几何"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL_deCdukpyu1rdH85XsEEREbpoqEauiJl"
+    },
+    {
+      "id": 151,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "How robots decide where to go",
+        "zh": "机器人如何决定去哪里"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLR9iNyexfIkk"
+    },
+    {
+      "id": 152,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Sensors for self-driving machines",
+        "zh": "自动驾驶机器的传感器"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOhE007XQu707Dy52qXiZGV"
+    },
+    {
+      "id": 153,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Data compression",
+        "zh": "数据压缩"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPj4uhbgUAaEKwNNak8xgkz"
+    },
+    {
+      "id": 154,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ma",
+        "ph"
+      ],
+      "title": {
+        "en": "Signals and systems, Stephen Boyd",
+        "zh": "信号与系统，Stephen Boyd"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLpGHT1n4-mAvjbBio7D_qpIN4bZqOOOST"
+    },
+    {
+      "id": 155,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Testing systems where mistakes cost lives",
+        "zh": "测试错误代价极高的系统"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOq1LMLI8U7djzDb8--xpaC"
+    },
+    {
+      "id": 156,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "The Theoretical Minimum, Leonard Susskind",
+        "zh": "理论最小值，Leonard Susskind"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL6i60qoDQhQGaGbbg-4aSwXJvxOqO6o5e"
+    },
+    {
+      "id": 157,
+      "section": "lecture",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Talks on computer systems",
+        "zh": "计算机系统讲座"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMWw6rRoeSpkiseTHzWj6vu"
+    },
+    {
+      "id": 158,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Python boot camp",
+        "zh": "Python 训练营"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLKW2Azk23ZtSeBcvJi0JnL7PapedOvwz9"
+    },
+    {
+      "id": 159,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "高效算法与难解问题 CS170",
+        "en": "Efficient Algorithms and Intractable Problems, CS170"
+      },
+      "desc": {
+        "zh": "练习算法设计、复杂度分析和归约。",
+        "en": "Practice algorithm design, complexity analysis and reductions."
+      },
+      "url": "https://cs170.org/",
+      "video": "https://www.youtube.com/playlist?list=PLIygTcviGPKD4TU_QsvJI0G7QnrIS_7Wn"
+    },
+    {
+      "id": 160,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Sketching algorithms",
+        "zh": "草图算法"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKCdx1AVD-CAzNk5uXDu9wIA"
+    },
+    {
+      "id": 161,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Foundations of machine learning",
+        "zh": "机器学习基础"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLgKuh-lKre11GbZWneln-VZDLHyejO7YD"
+    },
+    {
+      "id": 162,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Data, inference and decisions",
+        "zh": "数据、推断与决策"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKAEbY32OXjmkQbD0uRhge9Y"
+    },
+    {
+      "id": 163,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning, 2019",
+        "zh": "深度学习，2019"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLZSO_6-bSqHQHBCoGaObUljoXAyyqhpFW"
+    },
+    {
+      "id": 164,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep neural networks, 2023",
+        "zh": "深度神经网络，2023"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKAaj_UAJcazYN4964xZ7Lt1"
+    },
+    {
+      "id": 165,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep neural networks, 2025",
+        "zh": "深度神经网络，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKCJO2wgN4rjqRFozoPjvWQs"
+    },
+    {
+      "id": 166,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Agentic AI, 2025",
+        "zh": "智能体人工智能，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLS01nW3RtgoqGkm4UeqNeZLccW-OGc1fJ"
+    },
+    {
+      "id": 167,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Understanding large language models",
+        "zh": "理解大语言模型"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLJ66BAXN6D8H_gRQJGjmbnS5qCWoxJNfe"
+    },
+    {
+      "id": 168,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Advanced AI agents, 2025",
+        "zh": "高级人工智能智能体，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLS01nW3RtgorL3AW8REU9nGkzhvtn6Egn"
+    },
+    {
+      "id": 169,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Modern computer vision",
+        "zh": "现代计算机视觉"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLzWRmD0Vi2KVsrCqA4VnztE4t71KnTnP5"
+    },
+    {
+      "id": 170,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "li"
+      ],
+      "title": {
+        "en": "Cognitive science",
+        "zh": "认知科学"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLaMjLYzDGxvz1oT5gpFiY6rJZnlJ-1Xu-"
+    },
+    {
+      "id": 171,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Optimization in engineering",
+        "zh": "工程中的优化"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKAgyZlPB5QU5Size4whyrf3"
+    },
+    {
+      "id": 172,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep unsupervised learning",
+        "zh": "深度无监督学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLwRJQ4m4UJjPiJP3691u-qWwPGVKzSlNP"
+    },
+    {
+      "id": 173,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Big data with Twitter",
+        "zh": "基于 Twitter 的大数据"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLE8C1256A28C1487F"
+    },
+    {
+      "id": 174,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "How the internet works",
+        "zh": "互联网如何运作"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKD4RbcpiXKeyXrIImw-mGd-"
+    },
+    {
+      "id": 175,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "ma",
+        "cs"
+      ],
+      "title": {
+        "zh": "离散数学与概率 CS70",
+        "en": "Discrete Mathematics and Probability, CS70"
+      },
+      "desc": {
+        "zh": "从逻辑、证明与计数过渡到概率。",
+        "en": "Move from logic, proofs and counting to probability."
+      },
+      "url": "https://cs70.org/",
+      "video": "https://www.youtube.com/playlist?list=PLIygTcviGPKDV7TrbTokEDN0haWwiV_xp"
+    },
+    {
+      "id": 176,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Descriptive statistics",
+        "zh": "描述统计"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL_Ig1a5kxu56TfFnGlRlH2YpOBWGiYsQD"
+    },
+    {
+      "id": 177,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Probability",
+        "zh": "概率论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL_Ig1a5kxu57qPZnHm-ie-D7vs9g7U-Cl"
+    },
+    {
+      "id": 178,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Statistical computing",
+        "zh": "统计计算"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKCJjCMep25BtbRwehuNTd-l"
+    },
+    {
+      "id": 179,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Linear algebra and differential equations",
+        "zh": "线性代数与微分方程"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLShth7hrtLHO2U1XkrI6ZgMyuPHDxRcob"
+    },
+    {
+      "id": 180,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Discrete mathematics",
+        "zh": "离散数学"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLaVBOvvdB5ctaLM6AmkUaODhd4JhyP_zC"
+    },
+    {
+      "id": 181,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Embedded systems",
+        "zh": "嵌入式系统"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLu0nzW8Es1x0RIvuWdw1Diez2Clk8xAX5"
+    },
+    {
+      "id": 182,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Parallel computers",
+        "zh": "并行计算机"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLkFD6_40KJIx1CL7aIN9BwFL_sttEzfQ7"
+    },
+    {
+      "id": 183,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Design your own chip",
+        "zh": "设计你自己的芯片"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKDxxeCDskQsOOr5eBacGmJL"
+    },
+    {
+      "id": 184,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computer security, 2023",
+        "zh": "计算机安全，2023"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLfBkt1-_BHX_VxOWlmstguFxojSN742vz"
+    },
+    {
+      "id": 185,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computer security, 2021",
+        "zh": "计算机安全，2021"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKAPoe_0mUsXYaxZfsFyQyFE"
+    },
+    {
+      "id": 186,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Zero knowledge proofs",
+        "zh": "零知识证明"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLS01nW3Rtgor_yJmQsGBZAg5XM4TSGpPs"
+    },
+    {
+      "id": 187,
+      "section": "course",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "计算机图形学",
+        "en": "Computer Graphics"
+      },
+      "desc": {
+        "zh": "从几何建模到光照与渲染。",
+        "en": "Explore geometric modeling, lighting and rendering."
+      },
+      "url": "https://cs184.eecs.berkeley.edu/",
+      "video": "https://www.youtube.com/playlist?list=PLIygTcviGPKABEUa7EJzO8tgYRz120EpP",
+      "code": "CS184"
+    },
+    {
+      "id": 188,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Digital signals",
+        "zh": "数字信号"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKAVZtXnfoe689IBTJ2lNMmi"
+    },
+    {
+      "id": 189,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Digital images",
+        "zh": "数字图像"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKAa5Vt6T6Noo8I0VaopzXuH"
+    },
+    {
+      "id": 190,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Electromagnetic theory",
+        "zh": "电磁理论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL9Trid0A4Da1E9O0tWe9XYMTeuAcexVcp"
+    },
+    {
+      "id": 191,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Advanced robotics, Pieter Abbeel",
+        "zh": "高级机器人学，Pieter Abbeel"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLwRJQ4m4UJjNBPJdt8WamRAt4XKc639wF"
+    },
+    {
+      "id": 192,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Robots that learn",
+        "zh": "会学习的机器人"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLPaC96j0xdLcYLTSoSk9PO1Yg-1udJd-S"
+    },
+    {
+      "id": 193,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "bu"
+      ],
+      "title": {
+        "en": "Blockchain fundamentals",
+        "zh": "区块链基础"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLSONl1AVlZNU0QTGpbgEQXKHcmgYz-ddT"
+    },
+    {
+      "id": 194,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "bu",
+        "cs"
+      ],
+      "title": {
+        "en": "Blockchain for developers",
+        "zh": "面向开发者的区块链"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLSONl1AVlZNUzp71_H1kb87PvIh8kIZU9"
+    },
+    {
+      "id": 195,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma",
+        "ph"
+      ],
+      "title": {
+        "en": "Signals and systems",
+        "zh": "信号与系统"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKCFASN_5cR04KUST-G97bb-"
+    },
+    {
+      "id": 196,
+      "section": "lecture",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "多变量微积分视频",
+        "en": "Multivariable Calculus Videos"
+      },
+      "url": "https://math.berkeley.edu/~hutching/teach/53videos.html",
+      "code": "MATH 53",
+      "desc": {
+        "zh": "伯克利数学 53 课程的分主题视频索引。",
+        "en": "A topic-by-topic video index for Berkeley Math 53."
+      }
+    },
+    {
+      "id": 197,
+      "section": "book",
+      "uni": "berkeley",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "统计学在线教材 SticiGui",
+        "en": "SticiGui Statistics"
+      },
+      "url": "https://www.stat.berkeley.edu/users/stark/SticiGui/Text/index.htm",
+      "desc": {
+        "zh": "菲利普·斯塔克编写的概率与统计在线教材。",
+        "en": "Philip Stark’s online text on probability and statistics."
+      }
+    },
+    {
+      "id": 198,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Advanced algorithms",
+        "zh": "高级算法"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL6ogFv-ieghdoGKGg2Bik3Gl1glBTEu8c"
+    },
+    {
+      "id": 199,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "分布式系统课程表",
+        "en": "Distributed Systems Schedule"
+      },
+      "url": "https://pdos.csail.mit.edu/6.824/schedule.html",
+      "code": "6.5840",
+      "desc": {
+        "zh": "按周查看阅读材料、实验与课堂主题，学期随课程网站更新。",
+        "en": "Browse readings, labs and topics by week for the term shown on the site."
+      }
+    },
+    {
+      "id": 200,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Operating system engineering",
+        "zh": "操作系统工程"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLfciLKR3SgqNJKKIKUliWoNBBH1VHL3AP"
+    },
+    {
+      "id": 201,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Database systems",
+        "zh": "数据库系统"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLfciLKR3SgqOxCy1TIXXyfTqKzX2enDjK"
+    },
+    {
+      "id": 202,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Small and fast AI, EfficientML",
+        "zh": "小而快的人工智能，EfficientML"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL80kAHvQbh-pT4lCkDT53zT8DKmhE0idB"
+    },
+    {
+      "id": 203,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Introduction to machine learning, 2019",
+        "zh": "机器学习导论，2019"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLQEw29vp6f1Ae9dp8vkKB8H6sF1PHvP5N"
+    },
+    {
+      "id": 204,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning for self-driving cars",
+        "zh": "自动驾驶汽车的深度学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf"
+    },
+    {
+      "id": 205,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "How to AI almost anything",
+        "zh": "如何用人工智能处理几乎任何事情"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLWzwL390pi04"
+    },
+    {
+      "id": 206,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "en": "The theory of machine learning",
+        "zh": "机器学习理论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLB3sDpSRdrOvI1hYXNsa6Lety7K8FhPpx"
+    },
+    {
+      "id": 207,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Diffusion models, 2025",
+        "zh": "扩散模型，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL_1TbuIu65A_G908tHHvTnyQsueR17rMh"
+    },
+    {
+      "id": 208,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Applied convex optimization",
+        "zh": "应用凸优化"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL5SG6ajT9NZKxdvM1jQOLXmeKO7MfyLxR"
+    },
+    {
+      "id": 209,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai",
+        "ma"
+      ],
+      "title": {
+        "en": "Statistical learning theory",
+        "zh": "统计学习理论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLyGKBDfnk-iDj3FBd0Avr_dLbrU8VG73O"
+    },
+    {
+      "id": 210,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Maths for computer science, 2024",
+        "zh": "计算机科学数学，2024"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP61VNvICqk2HXJTonnKgAc9d"
+    },
+    {
+      "id": 211,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Introduction to probability",
+        "zh": "概率论导论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6"
+    },
+    {
+      "id": 212,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma",
+        "ai"
+      ],
+      "title": {
+        "en": "Matrix calculus for AI",
+        "zh": "面向人工智能的矩阵微积分"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP62EaLLH92E_VCN4izBKK6OE"
+    },
+    {
+      "id": 213,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Numerical algorithms, 2023",
+        "zh": "数值算法，2023"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLQ3UicqQtfNv_Io_NT1b0Nzr9YDqpK3Lb"
+    },
+    {
+      "id": 214,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma",
+        "ai"
+      ],
+      "title": {
+        "en": "Numerical algorithms, 2025",
+        "zh": "数值算法，2025"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLQ3UicqQtfNsivZX5TmUAoUkkBqFT8aOL"
+    },
+    {
+      "id": 215,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Theory of computation",
+        "zh": "计算理论"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP60_JNv2MmK3wkOt9syvfQWY"
+    },
+    {
+      "id": 216,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computer systems security, 2026",
+        "zh": "计算机系统安全，2026"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLA6Ht2dJt3SId7vE9P5mppWdj65_l6hl7"
+    },
+    {
+      "id": 217,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Cryptography",
+        "zh": "密码学"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL6ogFv-ieghe8MOIcpD6UDtdK-UMHG8oH"
+    },
+    {
+      "id": 218,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Computer graphics",
+        "zh": "计算机图形学"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLkHIj5SCfn3_PCotoqTetMpJc_jkpkgLt"
+    },
+    {
+      "id": 219,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "en": "Shape analysis",
+        "zh": "形状分析"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLkHIj5SCfn3-FeWqD3xeOZWP2kQYY654o"
+    },
+    {
+      "id": 220,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning for 3D scenes",
+        "zh": "三维场景的机器学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLPnHA108gNjUWkpFCJcV3QRBOJVfb1CjK"
+    },
+    {
+      "id": 221,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "li",
+        "ai"
+      ],
+      "title": {
+        "en": "Machine learning for genes",
+        "zh": "面向基因的机器学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca6dEYlNoZJwBaz__CdsaoKJ"
+    },
+    {
+      "id": 222,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "li",
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning in life sciences",
+        "zh": "生命科学中的深度学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca5sxV7aE3-PS9fYX3vUdIOX"
+    },
+    {
+      "id": 223,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "li",
+        "ai"
+      ],
+      "title": {
+        "en": "Computational biology, 2024",
+        "zh": "计算生物学，2024"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLypiXJdtIca4gtioEPLIExlAKvu64z7rc"
+    },
+    {
+      "id": 224,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Machine vision, Berthold Horn",
+        "zh": "机器视觉，Berthold Horn"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63pfpS1gV5P9tDxxL_e4W8O"
+    },
+    {
+      "id": 225,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Robots that use their hands",
+        "zh": "会用手的机器人"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLkx8KyIQkMfUSDs2hvTWzaq-cxGl8Ha69"
+    },
+    {
+      "id": 226,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ph",
+        "ma"
+      ],
+      "title": {
+        "en": "Signals and systems, 1987",
+        "zh": "信号与系统，1987"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL41692B571DD0AF9B"
+    },
+    {
+      "id": 227,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "li"
+      ],
+      "title": {
+        "en": "How the mind reads language",
+        "zh": "心智如何理解语言"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLlp18pgkl6U_Dfv59jF-NlAW6dwqYKZim"
+    },
+    {
+      "id": 228,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "en": "Music and computers",
+        "zh": "音乐与计算机"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP62vSB2sI0W8lQFKsmS2-A6R"
+    },
+    {
+      "id": 229,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Nuclear physics",
+        "zh": "核物理"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLOarn8QL6W_LOBTvWwLac5VCxJpkiHa-e"
+    },
+    {
+      "id": 230,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Highlights of calculus, Gilbert Strang",
+        "zh": "微积分精要，Gilbert Strang"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLBE9407EA64E2C318"
+    },
+    {
+      "id": 231,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "实分析",
+        "en": "Real Analysis"
+      },
+      "desc": {
+        "zh": "学习极限、连续性与严格证明。",
+        "en": "Study limits, continuity and rigorous proofs."
+      },
+      "url": "https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/",
+      "video": "https://www.youtube.com/playlist?list=PLUl4u3cNGP61O7HkcF7UImpM0cR_L2gSw"
+    },
+    {
+      "id": 232,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Real analysis, 18.100B",
+        "zh": "实分析，18.100B"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP62Ie7F_tTAhhXoX5_Cl8meG"
+    },
+    {
+      "id": 233,
+      "section": "lecture",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Fourier analysis",
+        "zh": "傅里叶分析"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLIygTcviGPKBMyjct4h5QLNBWxIeglSMA"
+    },
+    {
+      "id": 234,
+      "section": "course",
+      "uni": "mit",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "泛函分析导论",
+        "en": "Introduction to Functional Analysis"
+      },
+      "desc": {
+        "zh": "研究赋范空间、希尔伯特空间与线性算子。",
+        "en": "Explore normed spaces, Hilbert spaces and linear operators."
+      },
+      "url": "https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/",
+      "video": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63micsJp_--fRAjZXPrQzW_",
+      "code": "18.102"
+    },
+    {
+      "id": 235,
+      "section": "lecture",
+      "uni": "cambridge",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Principles of statistics",
+        "zh": "统计学原理"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLn1JSlh3WT_YBwXFUfRAb1ZOXnPYDgVNa"
+    },
+    {
+      "id": 236,
+      "section": "lecture",
+      "uni": "cambridge",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Mobile robots",
+        "zh": "移动机器人"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLaTKfS3-bDpDyOwrxLcQRGxY9XJw33ANo"
+    },
+    {
+      "id": 237,
+      "section": "lecture",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Supersymmetry",
+        "zh": "超对称"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLGqzsq0erqU44oUApLJPG7stYS6mToTjt"
+    },
+    {
+      "id": 238,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Deep learning for science, 2023",
+        "zh": "面向科学的深度学习，2023"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLJkYEExhe7rYY5HjpIJbgo-tDZ3bIAqAm"
+    },
+    {
+      "id": 239,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "AI in the sciences and engineering",
+        "zh": "科学与工程中的人工智能"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLJkYEExhe7rYFkBIB2U5pf_RWzYnFLj7r"
+    },
+    {
+      "id": 240,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "ma",
+        "ai"
+      ],
+      "title": {
+        "en": "Mathematics of data science",
+        "zh": "数据科学的数学"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLiud-28tsatIKUitdoH3EEUZL-9i516IL"
+    },
+    {
+      "id": 241,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Digital circuits, 2017",
+        "zh": "数字电路，2017"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL5Q2soXY2Zi-IXWTT7xoNYpst5-zdZQ6y"
+    },
+    {
+      "id": 242,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Design of digital circuits, 2019",
+        "zh": "数字电路设计，2019"
+      },
+      "url": "https://www.youtube.com/playlist?list=PL5Q2soXY2Zi8J58xLKBNFQFHRO3GrXxA9"
+    },
+    {
+      "id": 243,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "li",
+        "ai"
+      ],
+      "title": {
+        "en": "Working with big images",
+        "zh": "处理大型图像"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLTWuXgjdOrnmXVVQG5DRkVeOIGOcTmCIw"
+    },
+    {
+      "id": 244,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "en": "Quantum physics for everyone",
+        "zh": "人人都能学的量子物理"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLmE1-ewBrbkiOFq_vMXAww4GDMxDAB3pI"
+    },
+    {
+      "id": 245,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Programming robots with ROS",
+        "zh": "用 ROS 编写机器人程序"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLE-BQwvVGf8HOvwXPgtDfWoxd4Cc6ghiP"
+    },
+    {
+      "id": 246,
+      "section": "lecture",
+      "uni": "eth",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "en": "Robot learning",
+        "zh": "机器人学习"
+      },
+      "url": "https://www.youtube.com/playlist?list=PLPU18BnWYUZJx3_d901-GD6BGpeWwE2vx"
+    },
+    {
+      "id": 247,
+      "section": "library",
+      "uni": "mit",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "zh": "麻省理工学院出版社开放图书",
+        "en": "MIT Press Open Access Books"
+      },
+      "desc": {
+        "zh": "浏览出版社开放获取的研究著作。",
+        "en": "Browse the publisher’s open-access scholarly books."
+      },
+      "url": "https://direct.mit.edu/books/pages/open-access"
+    },
+    {
+      "id": 248,
+      "section": "library",
+      "uni": "mit",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "MIT theses and papers",
+        "zh": "MIT 学位论文与论文"
+      },
+      "desc": {
+        "en": "More than 137,000 documents, books and theses.",
+        "zh": "超过 137,000 份文献、图书与学位论文。"
+      },
+      "url": "https://dspace.mit.edu/"
+    },
+    {
+      "id": 249,
+      "section": "library",
+      "uni": "mit",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "zh": "麻省理工开放课程库",
+        "en": "MIT OpenCourseWare"
+      },
+      "desc": {
+        "zh": "检索已公开的课程、讲义、考试与视频。",
+        "en": "Search published course materials, lecture notes, exams and videos."
+      },
+      "url": "https://ocw.mit.edu/"
+    },
+    {
+      "id": 250,
+      "section": "library",
+      "uni": "mit",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "MIT on YouTube",
+        "zh": "YouTube 上的 MIT"
+      },
+      "desc": {
+        "en": "Thousands of full lectures.",
+        "zh": "数千个完整讲座。"
+      },
+      "url": "https://www.youtube.com/@mitocw"
+    },
+    {
+      "id": 252,
+      "section": "library",
+      "uni": "stanford",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Stanford Engineering Everywhere",
+        "zh": "Stanford Engineering Everywhere"
+      },
+      "desc": {
+        "en": "Full courses with homework and exams.",
+        "zh": "含作业与考试的完整课程。"
+      },
+      "url": "https://see.stanford.edu/"
+    },
+    {
+      "id": 253,
+      "section": "library",
+      "uni": "stanford",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "Stanford Online on YouTube",
+        "zh": "YouTube 上的 Stanford Online"
+      },
+      "desc": {
+        "en": "New AI lectures each year.",
+        "zh": "每年都有新的人工智能讲座。"
+      },
+      "url": "https://www.youtube.com/@stanfordonline"
+    },
+    {
+      "id": 254,
+      "section": "library",
+      "uni": "stanford",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "en": "Stanford exhibits",
+        "zh": "斯坦福展览"
+      },
+      "desc": {
+        "en": "Maps, photos and letters from the archive.",
+        "zh": "档案中的地图、照片与信件。"
+      },
+      "url": "https://exhibits.stanford.edu/"
+    },
+    {
+      "id": 255,
+      "section": "library",
+      "uni": "oxford",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "en": "Digital Bodleian",
+        "zh": "博德利数字图书馆"
+      },
+      "desc": {
+        "en": "Over a million pages from one of the oldest libraries.",
+        "zh": "一座最古老图书馆中的一百多万页资料。"
+      },
+      "url": "https://digital.bodleian.ox.ac.uk/"
+    },
+    {
+      "id": 256,
+      "section": "library",
+      "uni": "oxford",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "Oxford podcasts",
+        "zh": "牛津播客"
+      },
+      "desc": {
+        "en": "Over 4,000 free lectures.",
+        "zh": "超过 4,000 个免费讲座。"
+      },
+      "url": "https://podcasts.ox.ac.uk/"
+    },
+    {
+      "id": 257,
+      "section": "library",
+      "uni": "oxford",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "Oxford research papers",
+        "zh": "牛津研究论文"
+      },
+      "desc": {
+        "en": "Papers and theses, open to read.",
+        "zh": "论文与学位论文，开放阅读。"
+      },
+      "url": "https://ora.ox.ac.uk/"
+    },
+    {
+      "id": 258,
+      "section": "library",
+      "uni": "oxford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "Oxford Mathematics on YouTube",
+        "zh": "YouTube 上的牛津数学"
+      },
+      "desc": {
+        "en": "Real student lectures.",
+        "zh": "真实的学生课堂讲座。"
+      },
+      "url": "https://www.youtube.com/@OxfordMathematics"
+    },
+    {
+      "id": 259,
+      "section": "library",
+      "uni": "harvard",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "All free Harvard courses",
+        "zh": "哈佛全部免费课程"
+      },
+      "desc": {
+        "en": "The official list.",
+        "zh": "官方清单。"
+      },
+      "url": "https://pll.harvard.edu/catalog/free"
+    },
+    {
+      "id": 260,
+      "section": "library",
+      "uni": "harvard",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "zh": "哈佛图书馆馆藏指南",
+        "en": "Harvard Library Collections"
+      },
+      "desc": {
+        "zh": "按主题发现馆藏，部分资料需到馆或登录查阅。",
+        "en": "Browse collections by topic. Some items require a visit or sign-in."
+      },
+      "url": "https://library.harvard.edu/collections"
+    },
+    {
+      "id": 261,
+      "section": "library",
+      "uni": "harvard",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "Harvard research papers",
+        "zh": "哈佛研究论文"
+      },
+      "desc": {
+        "en": "Work of Harvard teachers, open to read.",
+        "zh": "哈佛教师的研究成果，开放阅读。"
+      },
+      "url": "https://dash.harvard.edu/"
+    },
+    {
+      "id": 262,
+      "section": "library",
+      "uni": "harvard",
+      "subjects": [
+        "cs",
+        "ai"
+      ],
+      "title": {
+        "en": "All CS50 courses",
+        "zh": "全部 CS50 课程"
+      },
+      "desc": {
+        "en": "Python, web, AI, SQL and more.",
+        "zh": "Python、网页、人工智能、SQL 等。"
+      },
+      "url": "https://cs50.harvard.edu/"
+    },
+    {
+      "id": 263,
+      "section": "library",
+      "uni": "cambridge",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "en": "Cambridge Digital Library",
+        "zh": "剑桥数字图书馆"
+      },
+      "desc": {
+        "en": "See the notebooks of Isaac Newton.",
+        "zh": "可以看到艾萨克·牛顿的笔记。"
+      },
+      "url": "https://cudl.lib.cam.ac.uk/"
+    },
+    {
+      "id": 264,
+      "section": "library",
+      "uni": "cambridge",
+      "subjects": [
+        "ph"
+      ],
+      "title": {
+        "zh": "戴维·童的物理学讲义",
+        "en": "David Tong’s Physics Notes"
+      },
+      "desc": {
+        "zh": "按主题查阅理论物理讲义与习题。",
+        "en": "Find theoretical physics notes and problem sheets by topic."
+      },
+      "url": "https://www.damtp.cam.ac.uk/user/tong/teaching.html"
+    },
+    {
+      "id": 265,
+      "section": "library",
+      "uni": "cambridge",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "Cambridge research papers",
+        "zh": "剑桥研究论文"
+      },
+      "desc": {
+        "en": "Papers and theses, open to read.",
+        "zh": "论文与学位论文，开放阅读。"
+      },
+      "url": "https://www.repository.cam.ac.uk/"
+    },
+    {
+      "id": 266,
+      "section": "library",
+      "uni": "cambridge",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "en": "NRICH",
+        "zh": "NRICH"
+      },
+      "desc": {
+        "en": "Maths problems for every level.",
+        "zh": "适合各个水平的数学问题。"
+      },
+      "url": "https://nrich.maths.org/"
+    },
+    {
+      "id": 267,
+      "section": "library",
+      "uni": "eth",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "en": "e-rara",
+        "zh": "e-rara"
+      },
+      "desc": {
+        "en": "More than 120,000 rare books, page by page.",
+        "zh": "超过 120,000 册珍本，可逐页阅读。"
+      },
+      "url": "https://www.e-rara.ch/"
+    },
+    {
+      "id": 268,
+      "section": "library",
+      "uni": "eth",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "ETH video portal",
+        "zh": "ETH 视频门户"
+      },
+      "desc": {
+        "en": "Recorded lectures of ETH.",
+        "zh": "ETH 的录播讲座。"
+      },
+      "url": "https://video.ethz.ch/"
+    },
+    {
+      "id": 269,
+      "section": "library",
+      "uni": "eth",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "ETH research papers",
+        "zh": "ETH 研究论文"
+      },
+      "desc": {
+        "en": "Papers and theses, open to read.",
+        "zh": "论文与学位论文，开放阅读。"
+      },
+      "url": "https://www.research-collection.ethz.ch/"
+    },
+    {
+      "id": 270,
+      "section": "library",
+      "uni": "eth",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "en": "Onur Mutlu on YouTube",
+        "zh": "YouTube 上的 Onur Mutlu"
+      },
+      "desc": {
+        "en": "Every lecture on how computers work.",
+        "zh": "关于计算机如何工作的全部讲座。"
+      },
+      "url": "https://www.youtube.com/OnurMutluLectures"
+    },
+    {
+      "id": 271,
+      "section": "library",
+      "uni": "imperial",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "Imperial research papers",
+        "zh": "帝国理工研究论文"
+      },
+      "desc": {
+        "en": "Papers and theses, open to read.",
+        "zh": "论文与学位论文，开放阅读。"
+      },
+      "url": "https://spiral.imperial.ac.uk/"
+    },
+    {
+      "id": 272,
+      "section": "book",
+      "uni": "berkeley",
+      "subjects": [
+        "ma",
+        "cs"
+      ],
+      "title": {
+        "en": "The Data 8 book",
+        "zh": "Data 8 教材"
+      },
+      "desc": {
+        "en": "Data science from zero.",
+        "zh": "从零开始的数据科学。"
+      },
+      "url": "https://inferentialthinking.com/"
+    },
+    {
+      "id": 273,
+      "section": "book",
+      "uni": "berkeley",
+      "subjects": [
+        "ma",
+        "cs"
+      ],
+      "title": {
+        "en": "The Data 100 book",
+        "zh": "Data 100 教材"
+      },
+      "desc": {
+        "en": "The next step after Data 8.",
+        "zh": "Data 8 之后的下一步。"
+      },
+      "url": "https://learningds.org/"
+    },
+    {
+      "id": 274,
+      "section": "library",
+      "uni": "berkeley",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "en": "eScholarship",
+        "zh": "eScholarship"
+      },
+      "desc": {
+        "en": "Open papers of the University of California.",
+        "zh": "加州大学的开放论文。"
+      },
+      "url": "https://escholarship.org/"
+    },
+    {
+      "id": 275,
+      "uni": "yale",
+      "subjects": [
+        "lit"
+      ],
+      "title": {
+        "zh": "弥尔顿与《失乐园》",
+        "en": "Milton"
+      },
+      "desc": {
+        "zh": "从早期诗作读到《失乐园》，考察自由意志与服从的冲突。",
+        "en": "Read Milton’s early poems and Paradise Lost with an eye to freedom and obedience."
+      },
+      "url": "https://oyc.yale.edu/english/engl-220",
+      "section": "course",
+      "code": "ENGL 220"
+    },
+    {
+      "id": 276,
+      "uni": "yale",
+      "subjects": [
+        "lit"
+      ],
+      "title": {
+        "zh": "现代诗歌",
+        "en": "Modern Poetry"
+      },
+      "desc": {
+        "zh": "从叶芝到奥登，辨认格律、声音与现代主义的变化。",
+        "en": "Trace shifts in meter and voice across modernist poetry from Yeats to Auden."
+      },
+      "url": "https://oyc.yale.edu/english/engl-310",
+      "section": "course",
+      "code": "ENGL 310"
+    },
+    {
+      "id": 277,
+      "uni": "yale",
+      "subjects": [
+        "lit"
+      ],
+      "title": {
+        "zh": "1945 年以来的美国小说",
+        "en": "The American Novel Since 1945"
+      },
+      "desc": {
+        "zh": "以战后小说为线索，分析叙事视角、身份与社会变迁。",
+        "en": "Explore narrative perspective, identity and social change in postwar fiction."
+      },
+      "url": "https://oyc.yale.edu/english/engl-291",
+      "section": "course",
+      "code": "ENGL 291"
+    },
+    {
+      "id": 278,
+      "uni": "yale",
+      "subjects": [
+        "hu",
+        "th"
+      ],
+      "title": {
+        "zh": "中世纪早期史（284–1000）",
+        "en": "The Early Middle Ages, 284–1000"
+      },
+      "desc": {
+        "zh": "从罗马帝国晚期讲到加洛林时代，追踪教会与政治秩序的变化。",
+        "en": "Follow the changing relationship between church and state from late Rome to the Carolingians."
+      },
+      "url": "https://oyc.yale.edu/history/hist-210",
+      "section": "course",
+      "code": "HIST 210"
+    },
+    {
+      "id": 279,
+      "uni": "yale",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "zh": "美国革命",
+        "en": "The American Revolution"
+      },
+      "desc": {
+        "zh": "从殖民地居民的选择理解独立战争与建国。",
+        "en": "Study independence and nation-building through the choices of colonists."
+      },
+      "url": "https://oyc.yale.edu/history/hist-116",
+      "section": "course",
+      "code": "HIST 116"
+    },
+    {
+      "id": 280,
+      "uni": "yale",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "zh": "美国内战与重建（1845–1877）",
+        "en": "The Civil War and Reconstruction Era"
+      },
+      "desc": {
+        "zh": "考察奴隶制、战争、解放与战后的公民权问题。",
+        "en": "Connect slavery and emancipation to the struggle over citizenship after the war."
+      },
+      "url": "https://oyc.yale.edu/history/hist-119",
+      "section": "course",
+      "code": "HIST 119"
+    },
+    {
+      "id": 281,
+      "uni": "yale",
+      "subjects": [
+        "hu",
+        "th"
+      ],
+      "title": {
+        "zh": "近代早期的英格兰",
+        "en": "Early Modern England"
+      },
+      "desc": {
+        "zh": "都铎与斯图亚特王朝的宗教改革、政治冲突和社会生活。",
+        "en": "Study the Reformation and everyday life under the Tudors and Stuarts."
+      },
+      "url": "https://oyc.yale.edu/history/hist-251",
+      "section": "course",
+      "code": "HIST 251"
+    },
+    {
+      "id": 282,
+      "uni": "yale",
+      "subjects": [
+        "hu",
+        "ch"
+      ],
+      "title": {
+        "zh": "环境政治与法律",
+        "en": "Environmental Politics and Law"
+      },
+      "desc": {
+        "zh": "从污染和资源保护案例理解环境政策如何形成。",
+        "en": "Examine environmental policy through cases involving pollution and conservation."
+      },
+      "url": "https://oyc.yale.edu/environmental-studies/evst-255",
+      "section": "course",
+      "code": "EVST 255"
+    },
+    {
+      "id": 285,
+      "uni": "yale",
+      "subjects": [
+        "lit"
+      ],
+      "title": {
+        "zh": "塞万提斯的《堂吉诃德》",
+        "en": "Cervantes’ Don Quixote"
+      },
+      "desc": {
+        "zh": "细读小说中的戏仿、叙述者与骑士传统。",
+        "en": "Read the novel through its narrators, parody and the tradition of chivalry."
+      },
+      "url": "https://oyc.yale.edu/spanish-and-portuguese/span-300",
+      "section": "course",
+      "code": "SPAN 300"
+    },
+    {
+      "id": 286,
+      "uni": "yale",
+      "subjects": [
+        "lit",
+        "th"
+      ],
+      "title": {
+        "zh": "英译本中的但丁",
+        "en": "Dante in Translation"
+      },
+      "desc": {
+        "zh": "循着《神曲》的旅程，探讨诗歌、政治与神学的交织。",
+        "en": "Explore the interplay of poetry, politics and theology in the Divine Comedy."
+      },
+      "url": "https://oyc.yale.edu/italian-language-and-literature/ital-310",
+      "section": "course",
+      "code": "ITAL 310"
+    },
+    {
+      "id": 287,
+      "uni": "yale",
+      "subjects": [
+        "hu"
+      ],
+      "title": {
+        "zh": "非裔美国人史",
+        "en": "African American History Since Emancipation"
+      },
+      "desc": {
+        "zh": "从奴隶解放讲到民权运动及其后续影响。",
+        "en": "Follow Black American history from emancipation through the civil rights era and beyond."
+      },
+      "url": "https://oyc.yale.edu/african-american-studies/afam-162",
+      "section": "course",
+      "code": "AFAM 162"
+    },
+    {
+      "id": 288,
+      "uni": "yale",
+      "subjects": [
+        "ch"
+      ],
+      "title": {
+        "zh": "有机化学 II",
+        "en": "Freshman Organic Chemistry II"
+      },
+      "desc": {
+        "zh": "衔接 CHEM 125a，进一步分析反应机理与合成。",
+        "en": "Continue CHEM 125a with reaction mechanisms and synthesis."
+      },
+      "url": "https://oyc.yale.edu/chemistry/chem-125b",
+      "section": "course",
+      "code": "CHEM 125B"
+    },
+    {
+      "id": 290,
+      "uni": "harvard",
+      "subjects": [
+        "cs",
+        "ma"
+      ],
+      "title": {
+        "zh": "用 R 编程入门",
+        "en": "CS50’s Introduction to Programming with R"
+      },
+      "desc": {
+        "zh": "从数据整理、函数到可视化，用练习巩固 R 语言基础。",
+        "en": "Practice functions, data transformation and visualization in R."
+      },
+      "url": "https://cs50.harvard.edu/r/",
+      "section": "course",
+      "code": "CS50R"
+    },
+    {
+      "id": 291,
+      "uni": "harvard",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "网络安全入门",
+        "en": "CS50’s Introduction to Cybersecurity"
+      },
+      "desc": {
+        "zh": "认识账号、设备和个人数据面临的风险与防护方法。",
+        "en": "Learn how to protect accounts, devices and personal information."
+      },
+      "url": "https://cs50.harvard.edu/cybersecurity/",
+      "section": "course",
+      "code": "CS50 Cybersecurity"
+    },
+    {
+      "id": 293,
+      "uni": "harvard",
+      "subjects": [
+        "cs",
+        "hu"
+      ],
+      "title": {
+        "zh": "法律人的计算机科学",
+        "en": "CS50’s Computer Science for Lawyers"
+      },
+      "desc": {
+        "zh": "通过法律情境理解算法、互联网和数据隐私。",
+        "en": "Explore algorithms, the internet and privacy through legal questions."
+      },
+      "url": "https://cs50.harvard.edu/law/",
+      "section": "course"
+    },
+    {
+      "id": 294,
+      "uni": "harvard",
+      "subjects": [
+        "cs",
+        "bu"
+      ],
+      "title": {
+        "zh": "商业中的计算机科学",
+        "en": "CS50’s Computer Science for Business"
+      },
+      "desc": {
+        "zh": "理解软件、数据和技术决策对企业的影响。",
+        "en": "See how software and data shape business decisions."
+      },
+      "url": "https://cs50.harvard.edu/business/",
+      "section": "course"
+    },
+    {
+      "id": 306,
+      "uni": "berkeley",
+      "subjects": [
+        "cs"
+      ],
+      "title": {
+        "zh": "计算机体系结构基础",
+        "en": "Great Ideas in Computer Architecture"
+      },
+      "desc": {
+        "zh": "用 C 和汇编理解处理器、缓存与并行计算。",
+        "en": "Use C and assembly to explore processors, caches and parallel computation."
+      },
+      "url": "https://cs61c.org/",
+      "section": "course",
+      "code": "CS61C"
+    },
+    {
+      "id": 307,
+      "uni": "stanford",
+      "subjects": [
+        "cs",
+        "ai"
+      ],
+      "title": {
+        "zh": "海量数据挖掘",
+        "en": "Mining Massive Data Sets"
+      },
+      "desc": {
+        "zh": "学习推荐系统、图分析与大规模计算方法。",
+        "en": "Explore recommender systems, graph analysis and large-scale computation."
+      },
+      "url": "https://web.stanford.edu/class/cs246/",
+      "section": "course",
+      "code": "CS246"
+    },
+    {
+      "id": 310,
+      "uni": "unc",
+      "subjects": [
+        "wr"
+      ],
+      "title": {
+        "zh": "大学写作实用指南",
+        "en": "Writing Tips and Tools"
+      },
+      "desc": {
+        "zh": "按任务查找选题、文献综述、论证与修订建议。",
+        "en": "Find practical guides to literature reviews, argument and revision."
+      },
+      "url": "https://writingcenter.unc.edu/tips-and-tools/",
+      "section": "library"
+    },
+    {
+      "id": 314,
+      "uni": "tufts",
+      "subjects": [
+        "lit",
+        "hu"
+      ],
+      "title": {
+        "zh": "珀尔修斯数字图书馆",
+        "en": "Perseus Digital Library"
+      },
+      "desc": {
+        "zh": "查阅古希腊语、拉丁语原典及英译本和词典。",
+        "en": "Read classical Greek and Latin texts alongside translations and dictionaries."
+      },
+      "url": "https://www.perseus.tufts.edu/hopper/",
+      "section": "library"
+    },
+    {
+      "id": 316,
+      "uni": "met",
+      "subjects": [
+        "lit"
+      ],
+      "title": {
+        "zh": "大都会艺术博物馆出版物",
+        "en": "MetPublications"
+      },
+      "desc": {
+        "zh": "检索展览图录与艺术史专著，部分提供全文。",
+        "en": "Search exhibition catalogues and art history books, including full-text editions."
+      },
+      "url": "https://www.metmuseum.org/met-publications",
+      "section": "library"
+    },
+    {
+      "id": 317,
+      "uni": "folger",
+      "subjects": [
+        "lit"
+      ],
+      "title": {
+        "zh": "莎士比亚作品集",
+        "en": "Shakespeare’s Works"
+      },
+      "desc": {
+        "zh": "按剧目阅读原文，查找人物、情节与编辑说明。",
+        "en": "Read plays with character lists, plot summaries and editorial notes."
+      },
+      "url": "https://www.folger.edu/explore/shakespeares-works/",
+      "section": "library"
+    },
+    {
+      "id": 318,
+      "uni": "ou",
+      "subjects": [
+        "gen"
+      ],
+      "title": {
+        "zh": "开放大学免费学习平台",
+        "en": "OpenLearn"
+      },
+      "desc": {
+        "zh": "按学科与难度浏览短课，适合先试学再深入。",
+        "en": "Explore short courses by subject and level before choosing a longer course."
+      },
+      "url": "https://www.open.edu/openlearn/",
+      "section": "library"
+    },
+    {
+      "id": 320,
+      "uni": "oi",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "统计学基础",
+        "en": "OpenIntro Statistics"
+      },
+      "desc": {
+        "zh": "通过数据集和章节练习学习抽样、估计与回归。",
+        "en": "Use datasets and exercises to study sampling, estimation and regression."
+      },
+      "url": "https://www.openintro.org/book/os/",
+      "section": "book"
+    },
+    {
+      "id": 323,
+      "uni": "mit",
+      "subjects": [
+        "ai"
+      ],
+      "title": {
+        "zh": "深度学习",
+        "en": "Deep Learning"
+      },
+      "desc": {
+        "zh": "古德费洛等人编写的在线教材，从线性代数讲到深度模型。",
+        "en": "Read Goodfellow, Bengio and Courville on mathematical foundations and deep networks."
+      },
+      "url": "https://www.deeplearningbook.org/",
+      "section": "book"
+    },
+    {
+      "id": 325,
+      "uni": "stanford",
+      "subjects": [
+        "ai",
+        "lit"
+      ],
+      "title": {
+        "zh": "语音与语言处理",
+        "en": "Speech and Language Processing"
+      },
+      "desc": {
+        "zh": "第三版草稿，涵盖语言模型、语义与语音技术。",
+        "en": "Read the third-edition draft on language models, semantics and speech technology."
+      },
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "section": "book"
+    },
+    {
+      "id": 326,
+      "uni": "stanford",
+      "subjects": [
+        "ma"
+      ],
+      "title": {
+        "zh": "凸优化",
+        "en": "Convex Optimization"
+      },
+      "desc": {
+        "zh": "配合例题学习凸集、对偶理论与最优化方法。",
+        "en": "Study convex sets, duality and optimization methods through worked examples."
+      },
+      "url": "https://web.stanford.edu/~boyd/cvxbook/",
+      "section": "book"
+    }
+  ]
+}

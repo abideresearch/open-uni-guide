@@ -1,0 +1,53 @@
+{
+  "title": { "zh": "现代名校自学工具箱", "en": "Modern Self-Study Toolkit" },
+  "subtitle": {
+    "zh": "打通语言、网络与输出三道门槛：别再把名校公开课当“电子榨菜”刷完就忘。",
+    "en": "Bridge language, access, and retention gaps—turn passive lectures into durable mastery."
+  },
+  "pillars": [
+    {
+      "id": "subtitle",
+      "step": "01",
+      "title": { "zh": "攻克语言：双语字幕与网页精读", "en": "Language: Bilingual Subtitles & Reading" },
+      "cn_stack": "沉浸式翻译（Immersive Translate）+ 官方英文逐字稿",
+      "global_stack": "Official English Transcripts + YouTube CC / Dual-Sub Extensions",
+      "body": {
+        "zh": "大多数人听不懂名校课，并不是知识跟不上，而是听力速度跟不上教授语速。优先打开本课典标明「含官方逐字稿」或「纯文字教材」的课程，用网页双语对照精读，效率比硬啃 1.0x 视频高两倍。",
+        "en": "Most non-native learners have the intellectual ability for elite courses but stumble on lecture speed. Start with official transcripts and web textbooks before forcing yourself through raw audio."
+      }
+    },
+    {
+      "id": "ai-tutor",
+      "step": "02",
+      "title": { "zh": "攻克答疑：防幻觉 AI 私人助教", "en": "Feedback: Source-Grounded AI Tutor" },
+      "cn_stack": "DeepSeek / Kimi（长 PDF 讲义解析极强）/ 豆包",
+      "global_stack": "Google NotebookLM（播客概览 + 零幻觉溯源）/ ChatGPT / Claude / Gemini",
+      "body": {
+        "zh": "不要直接问 AI“帮我总结这门课”，那样极易编造错误。正确做法是下载课程官方 PDF 讲义或复制英文逐字稿，投喂给 Kimi、DeepSeek 或 NotebookLM，再粘贴本课详情页提供的「苏格拉底追问提示词」，让它基于原文向你提问。",
+        "en": "Never ask an AI for a generic course summary from memory. Upload the official syllabus, PDF notes, or lecture transcript into NotebookLM, Claude, or ChatGPT, then run the Socratic prompt from each course card."
+      }
+    },
+    {
+      "id": "vocab",
+      "step": "03",
+      "title": { "zh": "攻克术语：开课前 15 分钟预热高频词", "en": "Terminology: 15-Min Pre-Lecture Vocab" },
+      "cn_stack": "Tuci 图词（开课核心词包）/ Anki 间隔重复",
+      "global_stack": "Tuci Visual Vocab / Anki Decks",
+      "body": {
+        "zh": "一门学科真正卡住理解的，往往只是 30–50 个高频专业词（如线性代数里的 eigenvector、经济学里的 opportunity cost）。开课前先把该门课的核心术语过一遍，再进课堂会瞬间顺畅。",
+        "en": "Usually just 30–50 domain terms block comprehension in a new discipline. Pre-study the core glossary before Lecture 1 so you focus on ideas instead of pausing every minute."
+      }
+    },
+    {
+      "id": "output",
+      "step": "04",
+      "title": { "zh": "攻克遗忘：用 30% 看课 + 70% 输出", "en": "Retention: 30% Input, 70% Output" },
+      "cn_stack": "一键导出 Markdown → 粘贴进 Notion / Obsidian / 飞书文档",
+      "global_stack": "One-Click Markdown Checklist → Notion / Obsidian",
+      "body": {
+        "zh": "收藏从未停止、学习从未开始，是公开课最大的陷阱。每门课详情页都准备了「15 分钟最小启动任务」与「费曼检验题」，并支持一键复制成 Notion/Obsidian 清单——把进度带进你每天真正打开的笔记软件里。",
+        "en": "Resource hoarding feels productive without building skill. Use each course's 15-minute starter and export the checklist straight into Notion or Obsidian where your real work lives."
+      }
+    }
+  ]
+}
