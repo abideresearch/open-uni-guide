@@ -10,8 +10,7 @@
     "subline_en": "Opinionated, zero-paywall canon · Honest access labels, dual-track study guides & AI companion kits"
   },
   "domains": {
-    "cn_primary": "https://opencanon.pages.dev/",
-    "cn_mirror": "https://open-uni-guide.pages.dev/",
+    "cn_primary": "https://open-uni-guide.pages.dev/",
     "global_ai_studio": "https://opencanon.ai.studio/",
     "tuci_url": "https://tucicards.pages.dev/",
     "feedback_url": "https://github.com/abideresearch/open-uni-guide/issues/new"
@@ -19,15 +18,15 @@
   "targets": {
     "cn": {
       "default_lang": "zh",
-      "canonical": "https://opencanon.pages.dev/",
-      "alt_entry_url": "https://open-uni-guide.pages.dev/",
-      "alt_entry_label_zh": "备用直连入口",
-      "alt_entry_label_en": "Backup Mirror"
+      "canonical": "https://open-uni-guide.pages.dev/",
+      "alt_entry_url": "https://open-uni-guide.pages.dev/#lang=en",
+      "alt_entry_label_zh": "英文版直达",
+      "alt_entry_label_en": "Chinese Edition"
     },
     "global": {
       "default_lang": "en",
       "canonical": "https://opencanon.ai.studio/",
-      "alt_entry_url": "https://opencanon.pages.dev/",
+      "alt_entry_url": "https://open-uni-guide.pages.dev/",
       "alt_entry_label_zh": "正式学习网站",
       "alt_entry_label_en": "Primary Site"
     }

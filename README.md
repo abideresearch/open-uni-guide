@@ -1,6 +1,6 @@
 # 开放课典 · OpenCanon
 
-**[正式学习网站](https://opencanon.pages.dev/) · [备用直连入口](https://open-uni-guide.pages.dev/) · [English](https://opencanon.pages.dev/#lang=en) · [反馈访问状态](https://github.com/abideresearch/open-uni-guide/issues/new)**
+**[正式学习网站](https://open-uni-guide.pages.dev/) · [English](https://open-uni-guide.pages.dev/#lang=en) · [30 天思辨微冲刺](https://open-uni-guide.pages.dev/#sprint=sprint-thinking) · [反馈访问状态](https://github.com/abideresearch/open-uni-guide/issues/new)**
 
 > 那些曾经只有少数人能够走进的课堂，今天，你也可以坐下来听一听。  
 > Fifty world-class university courses, verified for independent self-learners.
